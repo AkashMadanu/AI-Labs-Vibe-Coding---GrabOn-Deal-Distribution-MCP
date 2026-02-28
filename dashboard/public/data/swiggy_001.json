@@ -1,0 +1,200 @@
+{
+  "merchant_id": "swiggy_001",
+  "merchant_name": "Swiggy",
+  "category": "food",
+  "generated_at": "2026-02-27T00:00:00Z",
+  "copy": {
+    "email": {
+      "urgency": {
+        "en": {
+          "subject": "Last Few Hours: Flat ₹150 Off on Swiggy Orders",
+          "body": "Hunger doesn't wait, and neither should you. Swiggy is offering a flat ₹150 off on orders above ₹499 — but only for the next few hours. Whether it's biryani for lunch or pizza for dinner, use code SWIGGY150 before this deal vanishes. Your favorite meals are waiting, and time is not.",
+          "cta": "Order Before It Ends"
+        },
+        "hi": {
+          "subject": "बस कुछ घंटे बाकी: Swiggy पर ₹150 की छूट",
+          "body": "भूख किसी का इंतजार नहीं करती, और ये डील भी नहीं करेगी। Swiggy पर ₹499 से ऊपर के ऑर्डर पर फ्लैट ₹150 छूट — बस कुछ घंटों के लिए। लंच हो या डिनर, कोड SWIGGY150 लगाइए। वक्त निकल जाएगा, फिर पछताना पड़ेगा।",
+          "cta": "अभी ऑर्डर करें"
+        },
+        "te": {
+          "subject": "కొన్ని గంటలే: Swiggy పై ₹150 తగ్గింపు",
+          "body": "ఆకలికి ఓపిక ఉండదు, ఈ డీల్ కి కూడా ఉండదు. Swiggy లో ₹499 పైన ఆర్డర్లపై ఫ్లాట్ ₹150 ఆఫ్ — కొన్ని గంటలు మాత్రమే. లంచ్ అయినా డిన్నర్ అయినా SWIGGY150 కోడ్ వాడండి. ఆలస్యం చేస్తే అవకాశం చేజారుతుంది.",
+          "cta": "ఇప్పుడే ఆర్డర్ చేయండి"
+        }
+      },
+      "value": {
+        "en": {
+          "subject": "Flat ₹150 Off on Swiggy — Your Wallet Will Love This",
+          "body": "Here's a deal that makes every meal smarter. Get flat ₹150 off on Swiggy orders above ₹499 with code SWIGGY150. That ₹600 thali? Now just ₹450. The weekend burger combo? Under ₹400. From street food to restaurant favorites, every order saves you ₹150 today. Select cities only.",
+          "cta": "Save ₹150 Now"
+        },
+        "hi": {
+          "subject": "Swiggy पर ₹150 की फ्लैट छूट — जेब पर बोझ नहीं",
+          "body": "हर खाने पर ₹150 की बचत — ये मौका बार-बार नहीं आता। Swiggy पर ₹499+ ऑर्डर पर कोड SWIGGY150 लगाइए। ₹600 की थाली अब ₹450 में, वीकेंड बर्गर कॉम्बो ₹400 से भी कम। स्ट्रीट फूड से लेकर रेस्टोरेंट फेवरेट्स तक, आज हर ऑर्डर सस्ता। चुनिंदा शहरों में।",
+          "cta": "₹150 बचाएं"
+        },
+        "te": {
+          "subject": "Swiggy పై ₹150 ఫ్లాట్ ఆఫ్ — జేబుకి భారం లేదు",
+          "body": "ప్రతి భోజనంలో ₹150 ఆదా — ఈ అవకాశం మళ్ళీ రాదు. Swiggy లో ₹499+ ఆర్డర్లపై SWIGGY150 కోడ్ వాడండి. ₹600 థాలీ ఇప్పుడు ₹450 లో, బర్గర్ కాంబో ₹400 లోపు. స్ట్రీట్ ఫుడ్ నుండి రెస్టారెంట్ ఫేవరేట్ల వరకు, ఈరోజు ప్రతి ఆర్డర్ తక్కువే.",
+          "cta": "₹150 ఆదా చేయండి"
+        }
+      },
+      "social_proof": {
+        "en": {
+          "subject": "30,000+ Orders Today: Swiggy ₹150 Off Is Trending",
+          "body": "When 30,000 people order from Swiggy in a single day, you know the deal is real. Flat ₹150 off on orders above ₹499 using code SWIGGY150. The most ordered today? Biryani, butter chicken, and paneer tikka. Select cities only. Join the crowd — your dinner is sorted.",
+          "cta": "Join the Trend"
+        },
+        "hi": {
+          "subject": "आज 30,000+ ऑर्डर: Swiggy ₹150 छूट ट्रेंडिंग",
+          "body": "जब एक दिन में 30,000+ लोग Swiggy से ऑर्डर करें, तो डील पक्की बढ़िया है। ₹499+ ऑर्डर पर ₹150 फ्लैट छूट, कोड SWIGGY150। आज सबसे ज्यादा ऑर्डर? बिरयानी, बटर चिकन, पनीर टिक्का। चुनिंदा शहरों में। भीड़ में शामिल हो जाओ — डिनर तय है।",
+          "cta": "ट्रेंड में शामिल हों"
+        },
+        "te": {
+          "subject": "ఈరోజు 30,000+ ఆర్డర్లు: Swiggy ₹150 ఆఫ్ ట్రెండ్",
+          "body": "ఒక్క రోజులో 30,000+ మంది Swiggy నుండి ఆర్డర్ చేస్తే, డీల్ నిజంగా బాగుందని అర్థం. ₹499+ ఆర్డర్లపై ₹150 ఫ్లాట్ ఆఫ్, SWIGGY150 కోడ్. ఎక్కువగా ఆర్డర్? బిర్యానీ, బటర్ చికెన్, పనీర్ టిక్కా. అందరితో కలిసి ఆర్డర్ చేయండి.",
+          "cta": "ట్రెండ్ లో చేరండి"
+        }
+      }
+    },
+    "whatsapp": {
+      "urgency": {
+        "en": "🍔 Running out! Flat ₹150 OFF on Swiggy. Code: SWIGGY150 (min ₹499). Order your fav food before the deal ends! ⏰",
+        "hi": "🍔 समय निकल रहा है! Swiggy पर ₹150 OFF। कोड: SWIGGY150 (₹499+)। डील खत्म होने से पहले ऑर्डर करो! ⏰",
+        "te": "🍔 సమయం అయిపోతోంది! Swiggy ₹150 OFF. కోడ్: SWIGGY150 (₹499+). డీల్ ముగియకముందే ఆర్డర్ చేయండి! ⏰"
+      },
+      "value": {
+        "en": "💰 Flat ₹150 OFF on Swiggy! ₹600 biryani now ₹450. Code: SWIGGY150, min ₹499. Eat more, spend less 🍛",
+        "hi": "💰 Swiggy पर ₹150 OFF! ₹600 बिरयानी अब ₹450 में। कोड: SWIGGY150, मिन ₹499। पेट भरो, पैसे बचाओ 🍛",
+        "te": "💰 Swiggy ₹150 OFF! ₹600 బిర్యానీ ఇప్పుడు ₹450. కోడ్: SWIGGY150, మిన్ ₹499. బాగా తినండి, ఆదా చేయండి 🍛"
+      },
+      "social_proof": {
+        "en": "🔥 30K+ ordered on Swiggy today with ₹150 OFF! Top: biryani, butter chicken. Code: SWIGGY150, min ₹499. What's yours? 🍗",
+        "hi": "🔥 आज 30K+ ने Swiggy पर ₹150 OFF से ऑर्डर किया! टॉप: बिरयानी, बटर चिकन। कोड: SWIGGY150, ₹499+। तुम क्या मंगाओगे? 🍗",
+        "te": "🔥 ఈరోజు 30K+ మంది Swiggy ₹150 OFF తో ఆర్డర్ చేశారు! టాప్: బిర్యానీ. కోడ్: SWIGGY150, ₹499+. మీరేం ఆర్డర్ చేస్తారు? 🍗"
+      }
+    },
+    "push_notification": {
+      "urgency": {
+        "en": {
+          "title": "🍔 ₹150 Off Swiggy — Ending in Hours!",
+          "body": "Don't miss flat ₹150 off on food. Code SWIGGY150, orders ₹499+. Order now before time runs out!"
+        },
+        "hi": {
+          "title": "🍔 Swiggy ₹150 OFF — कुछ घंटों में खत्म!",
+          "body": "₹150 छूट छूटने मत दो। कोड SWIGGY150, ₹499+ ऑर्डर। अभी ऑर्डर करो!"
+        },
+        "te": {
+          "title": "🍔 Swiggy ₹150 OFF — కొన్ని గంటల్లో ముగుస్తుంది!",
+          "body": "₹150 ఆఫ్ మిస్ చేయకండి. SWIGGY150 కోడ్, ₹499+ ఆర్డర్. ఇప్పుడే ఆర్డర్ చేయండి!"
+        }
+      },
+      "value": {
+        "en": {
+          "title": "💰 Save ₹150 on Every Swiggy Order",
+          "body": "Flat ₹150 off food delivery. ₹600 meal now ₹450. Code SWIGGY150, min ₹499. Eat smart today."
+        },
+        "hi": {
+          "title": "💰 हर Swiggy ऑर्डर पर ₹150 बचाएं",
+          "body": "फूड डिलीवरी पर ₹150 फ्लैट छूट। ₹600 का खाना ₹450 में। कोड SWIGGY150, मिन ₹499।"
+        },
+        "te": {
+          "title": "💰 ప్రతి Swiggy ఆర్డర్ పై ₹150 ఆదా",
+          "body": "ఫుడ్ డెలివరీ ₹150 ఫ్లాట్ ఆఫ్. ₹600 భోజనం ₹450 లో. SWIGGY150 కోడ్, మిన్ ₹499."
+        }
+      },
+      "social_proof": {
+        "en": {
+          "title": "🔥 30K+ Ordered on Swiggy Today!",
+          "body": "Everyone's saving ₹150 on food today. Top picks: biryani, butter chicken. Code SWIGGY150, min ₹499."
+        },
+        "hi": {
+          "title": "🔥 आज 30K+ ने Swiggy से ऑर्डर किया!",
+          "body": "सब ₹150 बचा रहे हैं। टॉप: बिरयानी, बटर चिकन। कोड SWIGGY150, ₹499+।"
+        },
+        "te": {
+          "title": "🔥 ఈరోజు 30K+ మంది Swiggy ఆర్డర్ చేశారు!",
+          "body": "అందరూ ₹150 ఆదా చేస్తున్నారు. టాప్: బిర్యానీ, బటర్ చికెన్. SWIGGY150 కోడ్, ₹499+."
+        }
+      }
+    },
+    "glance_lockscreen": {
+      "urgency": {
+        "en": "Swiggy flat Rs.150 off ending soon. Code SWIGGY150 on orders above Rs.499. Order your favorite food before time runs out.",
+        "hi": "Swiggy पर Rs.150 छूट जल्द खत्म। कोड SWIGGY150, Rs.499+ ऑर्डर पर। वक्त निकलने से पहले ऑर्डर करो।",
+        "te": "Swiggy Rs.150 ఆఫ్ త్వరలో ముగుస్తుంది. SWIGGY150 కోడ్, Rs.499+ ఆర్డర్లపై. సమయం ముగియకముందే ఆర్డర్ చేయండి."
+      },
+      "value": {
+        "en": "Save Rs.150 on Swiggy food delivery. Flat off on orders above Rs.499. Code SWIGGY150. Your next meal just got cheaper.",
+        "hi": "Swiggy फूड डिलीवरी पर Rs.150 बचत। Rs.499+ ऑर्डर पर फ्लैट छूट। कोड SWIGGY150। अगला खाना सस्ता।",
+        "te": "Swiggy ఫుడ్ డెలివరీ పై Rs.150 ఆదా. Rs.499+ ఆర్డర్లపై ఫ్లాట్ ఆఫ్. SWIGGY150 కోడ్. తదుపరి భోజనం తక్కువలో."
+      },
+      "social_proof": {
+        "en": "30,000 people ordered on Swiggy today saving Rs.150 each. Biryani and butter chicken are trending. Code SWIGGY150, min Rs.499.",
+        "hi": "आज 30,000 लोगों ने Swiggy पर Rs.150 बचाकर ऑर्डर किया। बिरयानी और बटर चिकन ट्रेंडिंग। कोड SWIGGY150, ₹499+।",
+        "te": "ఈరోజు 30,000 మంది Swiggy లో Rs.150 ఆదా చేసి ఆర్డర్ చేశారు. బిర్యానీ ట్రెండింగ్. SWIGGY150 కోడ్, Rs.499+."
+      }
+    },
+    "payu_checkout_banner": {
+      "urgency": {
+        "en": "Swiggy ₹150 OFF — Ending Soon!",
+        "hi": "Swiggy ₹150 OFF — जल्द खत्म!",
+        "te": "Swiggy ₹150 OFF — త్వరలో ముగుస్తుంది!"
+      },
+      "value": {
+        "en": "Use SWIGGY150 — Save ₹150 on Food",
+        "hi": "SWIGGY150 लगाएं — ₹150 बचाएं",
+        "te": "SWIGGY150 వాడండి — ₹150 ఆదా"
+      },
+      "social_proof": {
+        "en": "30K+ saved ₹150 on Swiggy today",
+        "hi": "30K+ ने आज Swiggy पर ₹150 बचाए",
+        "te": "30K+ మంది Swiggy ₹150 ఆదా చేశారు"
+      }
+    },
+    "instagram": {
+      "urgency": {
+        "en": {
+          "caption": "Your kitchen can take a break tonight 🍔\n\nFlat ₹150 OFF on Swiggy — biryani, pizza, rolls, thalis. Code SWIGGY150, min ₹499. But hurry, this deal won't last long!\n\nStop cooking. Start ordering.\nLink in bio 👆",
+          "hashtags": "#SwiggyOffer #150Off #FoodDeal #OrderNow #Swiggy #FoodDelivery #Biryani #Pizza #DealOfTheDay #FoodLovers #HurryUp #LimitedOffer"
+        },
+        "hi": {
+          "caption": "आज किचन को छुट्टी दो 🍔\n\nSwiggy पर ₹150 फ्लैट OFF — बिरयानी, पिज़्ज़ा, रोल, थाली। कोड SWIGGY150, ₹499+। पर जल्दी करो, डील जल्द खत्म!\n\nखाना बनाना छोड़ो। ऑर्डर करो।\nलिंक बायो में 👆",
+          "hashtags": "#SwiggyOffer #150Off #FoodDeal #OrderNow #Swiggy #FoodDelivery #Biryani #Pizza #DealOfTheDay #FoodLovers"
+        },
+        "te": {
+          "caption": "ఈ రాత్రి వంటింటికి సెలవు ఇవ్వండి 🍔\n\nSwiggy పై ₹150 ఫ్లాట్ OFF — బిర్యానీ, పిజ్జా, రోల్స్, థాలీ. SWIGGY150 కోడ్, ₹499+. త్వరగా, డీల్ ముగుస్తుంది!\n\nవంట ఆపండి. ఆర్డర్ చేయండి.\nబయోలో లింక్ 👆",
+          "hashtags": "#SwiggyOffer #150Off #FoodDeal #OrderNow #Swiggy #FoodDelivery #Biryani #Pizza #DealOfTheDay #FoodLovers"
+        }
+      },
+      "value": {
+        "en": {
+          "caption": "Tonight's dinner math 🧮\n\n₹650 biryani combo → ₹500 with SWIGGY150\n₹550 pizza meal → ₹400\n₹499 thali → ₹349\n\nFlat ₹150 OFF on Swiggy (min ₹499). Every order is lighter on the wallet.\nLink in bio 👆",
+          "hashtags": "#SwiggySavings #FoodDeals #150Off #Swiggy #FoodDelivery #EatSmart #BudgetEats #DinnerPlans #FoodLovers #DealAlert"
+        },
+        "hi": {
+          "caption": "आज के डिनर का हिसाब 🧮\n\n₹650 बिरयानी कॉम्बो → ₹500 SWIGGY150 से\n₹550 पिज़्ज़ा मील → ₹400\n₹499 थाली → ₹349\n\nSwiggy पर ₹150 फ्लैट OFF (मिन ₹499)। हर ऑर्डर जेब पर हल्का।\nलिंक बायो में 👆",
+          "hashtags": "#SwiggySavings #FoodDeals #150Off #Swiggy #FoodDelivery #EatSmart #BudgetEats #DinnerPlans #FoodLovers #बचत"
+        },
+        "te": {
+          "caption": "ఈ రాత్రి డిన్నర్ లెక్క 🧮\n\n₹650 బిర్యానీ కాంబో → ₹500 SWIGGY150 తో\n₹550 పిజ్జా మీల్ → ₹400\n₹499 థాలీ → ₹349\n\nSwiggy ₹150 ఫ్లాట్ OFF (మిన్ ₹499). ప్రతి ఆర్డర్ జేబుకి తేలిక.\nబయోలో లింక్ 👆",
+          "hashtags": "#SwiggySavings #FoodDeals #150Off #Swiggy #FoodDelivery #EatSmart #BudgetEats #DinnerPlans #FoodLovers #ఆదా"
+        }
+      },
+      "social_proof": {
+        "en": {
+          "caption": "30,000+ people ordered on Swiggy today saving ₹150 each 🔥\n\nMost ordered:\n→ Dum biryani\n→ Butter chicken\n→ Paneer tikka\n→ Pizza combos\n\nFlat ₹150 off. Code SWIGGY150, min ₹499. What are you ordering tonight?\nLink in bio 👆",
+          "hashtags": "#SwiggyTrending #FoodCommunity #30KOrders #Swiggy #FoodDelivery #Biryani #ButterChicken #PaneerTikka #DealOfTheDay #FoodLovers"
+        },
+        "hi": {
+          "caption": "आज 30,000+ लोगों ने Swiggy पर ₹150 बचाकर ऑर्डर किया 🔥\n\nसबसे ज्यादा ऑर्डर:\n→ दम बिरयानी\n→ बटर चिकन\n→ पनीर टिक्का\n→ पिज़्ज़ा कॉम्बो\n\n₹150 फ्लैट छूट। कोड SWIGGY150, ₹499+। तुम क्या मंगाओगे?\nलिंक बायो में 👆",
+          "hashtags": "#SwiggyTrending #FoodCommunity #30KOrders #Swiggy #FoodDelivery #Biryani #ButterChicken #PaneerTikka #DealOfTheDay #ट्रेंडिंग"
+        },
+        "te": {
+          "caption": "ఈరోజు 30,000+ మంది Swiggy లో ₹150 ఆదా చేసి ఆర్డర్ చేశారు 🔥\n\nఎక్కువగా ఆర్డర్:\n→ దమ్ బిర్యానీ\n→ బటర్ చికెన్\n→ పనీర్ టిక్కా\n→ పిజ్జా కాంబోస్\n\n₹150 ఫ్లాట్ ఆఫ్. SWIGGY150 కోడ్, ₹499+. మీరేం ఆర్డర్ చేస్తారు?\nబయోలో లింక్ 👆",
+          "hashtags": "#SwiggyTrending #FoodCommunity #30KOrders #Swiggy #FoodDelivery #Biryani #ButterChicken #PaneerTikka #DealOfTheDay #ట్రెండింగ్"
+        }
+      }
+    }
+  }
+}

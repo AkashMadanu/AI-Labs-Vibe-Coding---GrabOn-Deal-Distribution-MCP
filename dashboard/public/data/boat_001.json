@@ -1,0 +1,200 @@
+{
+  "merchant_id": "boat_001",
+  "merchant_name": "boAt",
+  "category": "electronics",
+  "generated_at": "2026-02-27T00:00:00Z",
+  "copy": {
+    "email": {
+      "urgency": {
+        "en": {
+          "subject": "Final Hours: 30% Off boAt Headphones & Speakers",
+          "body": "Time is running out. boAt's 30% off sale on headphones and speakers ends tonight. Those Rockerz you've been eyeing? They won't be this price again. Top-rated earbuds and party speakers are selling fast — once stock clears, the deal is done. Use code BOAT30 on orders above ₹999. Don't wait until the notification says 'sold out.'",
+          "cta": "Grab Your boAt Deal"
+        },
+        "hi": {
+          "subject": "आखिरी मौका: boAt पर 30% छूट खत्म होने वाली है",
+          "body": "वक्त निकल रहा है! boAt के हेडफोन्स और स्पीकर्स पर 30% छूट आज रात खत्म हो जाएगी। वो Rockerz जो आपने सेव किए थे? इतने सस्ते फिर नहीं मिलेंगे। टॉप रेटेड ईयरबड्स और पार्टी स्पीकर्स तेजी से बिक रहे हैं। कोड BOAT30 लगाइए, ₹999 से ऊपर के ऑर्डर पर। बाद में पछताने से अच्छा अभी ले लो।",
+          "cta": "अभी खरीदें"
+        },
+        "te": {
+          "subject": "చివరి గంటలు: boAt పై 30% తగ్గింపు ముగుస్తుంది",
+          "body": "సమయం అయిపోతోంది! boAt హెడ్‌ఫోన్లు & స్పీకర్లపై 30% తగ్గింపు ఈ రాత్రి ముగుస్తుంది. మీరు చూస్తున్న Rockerz? ఇంత తక్కువ ధరలో మళ్ళీ దొరకవు. టాప్ రేటెడ్ ఇయర్‌బడ్స్ & పార్టీ స్పీకర్లు వేగంగా అమ్ముడవుతున్నాయి. BOAT30 కోడ్ వాడండి, ₹999 పైన ఆర్డర్లపై. తర్వాత బాధపడేకంటే ఇప్పుడే తీసుకోండి.",
+          "cta": "ఇప్పుడే కొనండి"
+        }
+      },
+      "value": {
+        "en": {
+          "subject": "Save 30% on boAt: Premium Sound, Smart Price",
+          "body": "Great audio doesn't have to break the bank. Get 30% off on boAt's best-selling headphones and speakers right now. Those ₹1,499 Rockerz? Yours for ₹1,049. Premium bass, sweat-proof builds, and 20-hour battery life — all at prices that make sense. Apply code BOAT30 on orders above ₹999. Your ears deserve an upgrade without the premium price tag.",
+          "cta": "Unlock 30% Savings"
+        },
+        "hi": {
+          "subject": "boAt पर 30% बचत: बेहतरीन साउंड, सही कीमत",
+          "body": "शानदार म्यूजिक के लिए जेब खाली करने की जरूरत नहीं। boAt के बेस्टसेलर हेडफोन्स और स्पीकर्स पर अभी 30% छूट। ₹1,499 के Rockerz अब सिर्फ ₹1,049 में। धमाकेदार बेस, पसीने-प्रूफ डिज़ाइन और 20 घंटे की बैटरी — सब बजट में। कोड BOAT30 लगाइए, ₹999+ ऑर्डर पर। पूरी कीमत देना बुद्धिमानी नहीं।",
+          "cta": "30% बचत पाएं"
+        },
+        "te": {
+          "subject": "boAt పై 30% ఆదా: ప్రీమియం సౌండ్, తక్కువ ధర",
+          "body": "మంచి ఆడియో కోసం ఎక్కువ ఖర్చు చేయాల్సిన అవసరం లేదు. boAt బెస్ట్‌సెల్లింగ్ హెడ్‌ఫోన్లు & స్పీకర్లపై 30% తగ్గింపు. ₹1,499 Rockerz ఇప్పుడు ₹1,049. పవర్‌ఫుల్ బేస్, చెమట-నిరోధక డిజైన్, 20 గంటల బ్యాటరీ — అంతా బడ్జెట్‌లో. BOAT30 కోడ్, ₹999+ ఆర్డర్లపై. ఫుల్ ప్రైస్ చెల్లించడం తెలివి కాదు.",
+          "cta": "30% ఆదా పొందండి"
+        }
+      },
+      "social_proof": {
+        "en": {
+          "subject": "Join 8,500+ Music Lovers: 30% Off boAt Today",
+          "body": "The numbers speak for themselves. Over 8,500 music lovers have already grabbed 30% off on boAt headphones and speakers today. Most popular picks? Rockerz wireless earbuds, Stone party speakers, and Airdopes. When this many people jump on a deal, you know it's worth it. Code BOAT30 on orders above ₹999. Hear what everyone's raving about.",
+          "cta": "See Top Picks"
+        },
+        "hi": {
+          "subject": "8,500+ म्यूजिक लवर्स की पसंद: boAt 30% OFF",
+          "body": "आंकड़े खुद बोलते हैं। आज 8,500 से ज्यादा म्यूजिक लवर्स ने boAt पर 30% छूट का फायदा उठाया है। सबकी पसंद? Rockerz वायरलेस ईयरबड्स, Stone पार्टी स्पीकर्स और Airdopes। जब इतने लोग एक डील पर टूट पड़ें, तो समझो मामला पक्का है। कोड BOAT30, ₹999+ ऑर्डर पर।",
+          "cta": "टॉप पिक्स देखें"
+        },
+        "te": {
+          "subject": "8,500+ మ్యూజిక్ లవర్ల ఎంపిక: boAt 30% OFF",
+          "body": "నంబర్లే చెబుతున్నాయి. ఈరోజు 8,500+ మంది మ్యూజిక్ లవర్లు boAt పై 30% తగ్గింపు తీసుకున్నారు. అందరి ఫేవరెట్? Rockerz వైర్‌లెస్ ఇయర్‌బడ్స్, Stone పార్టీ స్పీకర్లు, Airdopes. ఇంతమంది ఎంచుకుంటే మంచిదే అని అర్థం. BOAT30 కోడ్, ₹999+ ఆర్డర్లపై.",
+          "cta": "టాప్ పిక్స్ చూడండి"
+        }
+      }
+    },
+    "whatsapp": {
+      "urgency": {
+        "en": "⏰ Last few hours! boAt 30% OFF on headphones & speakers. Code: BOAT30 (min ₹999). Rockerz selling out fast — don't miss it! 🎧",
+        "hi": "⏰ बस कुछ घंटे! boAt पर 30% OFF हेडफोन्स और स्पीकर्स। कोड: BOAT30 (₹999+)। Rockerz खत्म हो रहे — चूको मत! 🎧",
+        "te": "⏰ కొన్ని గంటలే! boAt 30% OFF హెడ్‌ఫోన్లు & స్పీకర్లు. కోడ్: BOAT30 (₹999+). Rockerz అమ్ముడవుతున్నాయి — మిస్ అవ్వకండి! 🎧"
+      },
+      "value": {
+        "en": "💰 Flat 30% OFF on boAt! ₹1,499 Rockerz now ₹1,049. Code: BOAT30, min ₹999. Premium sound at budget price — smart move 🎯",
+        "hi": "💰 boAt पर सीधे 30% OFF! ₹1,499 Rockerz अब ₹1,049। कोड: BOAT30, मिन ₹999। धमाकेदार साउंड, बजट कीमत 🎯",
+        "te": "💰 boAt లో ఫ్లాట్ 30% OFF! ₹1,499 Rockerz ఇప్పుడు ₹1,049. కోడ్: BOAT30, మిన్ ₹999. ప్రీమియం సౌండ్, బడ్జెట్ ధర 🎯"
+      },
+      "social_proof": {
+        "en": "🔥 8.5K+ grabbed boAt 30% OFF today! Trending: Rockerz earbuds & Stone speakers. Code: BOAT30, min ₹999. Join the bass lovers! 🎧",
+        "hi": "🔥 आज 8.5K+ ने boAt 30% OFF लिया! ट्रेंडिंग: Rockerz ईयरबड्स और Stone स्पीकर्स। कोड: BOAT30, ₹999+। शामिल हो जाओ! 🎧",
+        "te": "🔥 ఈరోజు 8.5K+ మంది boAt 30% OFF తీసుకున్నారు! ట్రెండింగ్: Rockerz & Stone స్పీకర్లు. కోడ్: BOAT30, ₹999+. మీరూ చేరండి! 🎧"
+      }
+    },
+    "push_notification": {
+      "urgency": {
+        "en": {
+          "title": "⏰ Hours Left — boAt 30% Off Ends Tonight!",
+          "body": "Rockerz & Airdopes selling out. Use BOAT30 before midnight — this deal won't return!"
+        },
+        "hi": {
+          "title": "⏰ कुछ घंटे बाकी — boAt 30% OFF खत्म!",
+          "body": "Rockerz और Airdopes तेज़ी से बिक रहे हैं। BOAT30 लगाइए — यह डील वापस नहीं आएगी!"
+        },
+        "te": {
+          "title": "⏰ కొన్ని గంటలే — boAt 30% OFF ముగుస్తుంది!",
+          "body": "Rockerz & Airdopes వేగంగా అమ్ముడవుతున్నాయి. BOAT30 వాడండి — ఈ డీల్ తిరిగి రాదు!"
+        }
+      },
+      "value": {
+        "en": {
+          "title": "💰 Save 30% on boAt — Premium Sound!",
+          "body": "₹1,499 Rockerz now ₹1,049. Code BOAT30 on orders ₹999+. Best price this month on earbuds."
+        },
+        "hi": {
+          "title": "💰 boAt पर 30% बचाएं — शानदार साउंड!",
+          "body": "₹1,499 Rockerz अब ₹1,049। कोड BOAT30, ₹999+ ऑर्डर। इस महीने की बेस्ट कीमत।"
+        },
+        "te": {
+          "title": "💰 boAt లో 30% ఆదా — ప్రీమియం సౌండ్!",
+          "body": "₹1,499 Rockerz ఇప్పుడు ₹1,049. BOAT30 కోడ్, ₹999+ ఆర్డర్లపై. ఈ నెల బెస్ట్ ధర."
+        }
+      },
+      "social_proof": {
+        "en": {
+          "title": "🔥 8,500+ Music Fans Chose boAt Today!",
+          "body": "30% off is trending — Rockerz & Stone speakers flying off shelves. Use BOAT30 now!"
+        },
+        "hi": {
+          "title": "🔥 8,500+ म्यूजिक फैन्स ने boAt चुना!",
+          "body": "30% छूट ट्रेंड कर रही है — Rockerz और Stone स्पीकर्स उड़ रहे हैं। BOAT30 लगाइए!"
+        },
+        "te": {
+          "title": "🔥 8,500+ మ్యూజిక్ ఫ్యాన్స్ boAt ఎంచుకున్నారు!",
+          "body": "30% తగ్గింపు ట్రెండింగ్ — Rockerz & Stone స్పీకర్లు ఎగిరిపోతున్నాయి. BOAT30 వాడండి!"
+        }
+      }
+    },
+    "glance_lockscreen": {
+      "urgency": {
+        "en": "boAt 30% OFF on headphones and speakers ends tonight. Code BOAT30 on orders above Rs.999. Top earbuds selling out — open now before stock runs out.",
+        "hi": "boAt हेडफोन्स और स्पीकर्स पर 30% OFF आज रात खत्म। कोड BOAT30, Rs.999+ ऑर्डर पर। टॉप ईयरबड्स बिक रहे हैं — अभी देखो।",
+        "te": "boAt హెడ్‌ఫోన్లు & స్పీకర్లపై 30% OFF ఈ రాత్రి ముగుస్తుంది. కోడ్ BOAT30, Rs.999+ ఆర్డర్లపై. ఇయర్‌బడ్స్ అమ్ముడవుతున్నాయి — ఇప్పుడే చూడండి."
+      },
+      "value": {
+        "en": "Flat 30% OFF on boAt headphones and speakers. Rs.1,499 Rockerz now Rs.1,049. Code BOAT30 on orders Rs.999 and above. Best audio deals this month.",
+        "hi": "boAt हेडफोन्स और स्पीकर्स पर सीधे 30% OFF। Rs.1,499 Rockerz अब Rs.1,049। कोड BOAT30, Rs.999+ ऑर्डर। इस महीने की बेस्ट ऑडियो डील।",
+        "te": "boAt హెడ్‌ఫోన్లు & స్పీకర్లపై ఫ్లాట్ 30% OFF. Rs.1,499 Rockerz ఇప్పుడు Rs.1,049. BOAT30 కోడ్, Rs.999+ ఆర్డర్లపై. ఈ నెల బెస్ట్ ఆడియో డీల్."
+      },
+      "social_proof": {
+        "en": "8,500 music lovers grabbed boAt 30% OFF today. Trending: Rockerz earbuds, Stone speakers, Airdopes. Code BOAT30, min Rs.999 order.",
+        "hi": "आज 8,500 म्यूजिक लवर्स ने boAt 30% OFF लिया। ट्रेंडिंग: Rockerz ईयरबड्स, Stone स्पीकर्स। कोड BOAT30, मिन Rs.999।",
+        "te": "ఈరోజు 8,500 మంది boAt 30% OFF తీసుకున్నారు. ట్రెండింగ్: Rockerz ఇయర్‌బడ్స్, Stone స్పీకర్లు. BOAT30 కోడ్, మిన్ Rs.999."
+      }
+    },
+    "payu_checkout_banner": {
+      "urgency": {
+        "en": "boAt 30% OFF — Ends Tonight!",
+        "hi": "boAt 30% OFF — आज रात खत्म!",
+        "te": "boAt 30% OFF — ఈ రాత్రి ముగుస్తుంది!"
+      },
+      "value": {
+        "en": "Apply BOAT30 — Save 30% on boAt",
+        "hi": "BOAT30 लगाएं — boAt पर 30% बचाएं",
+        "te": "BOAT30 వాడండి — boAt 30% ఆదా"
+      },
+      "social_proof": {
+        "en": "8.5K+ chose boAt 30% OFF today",
+        "hi": "8.5K+ ने आज boAt 30% OFF चुना",
+        "te": "8.5K+ మంది boAt 30% OFF ఎంచుకున్నారు"
+      }
+    },
+    "instagram": {
+      "urgency": {
+        "en": {
+          "caption": "The clock is ticking. boAt just dropped 30% off on ALL headphones and speakers — and it ends TONIGHT! 🎧\n\nRockerz, Airdopes, Stone speakers — your next audio upgrade is waiting at the lowest price. Don't scroll past and regret it tomorrow.\n\nCode: BOAT30 | Min order: ₹999\nLink in bio 👆",
+          "hashtags": "#boAt #boAtLifestyle #30PercentOff #HeadphoneDeal #SpeakerSale #AudioDeals #Rockerz #Airdopes #TechDeal #GadgetSale #LimitedTime #DealOfTheDay"
+        },
+        "hi": {
+          "caption": "टिक-टॉक हो रही है! boAt के सभी हेडफोन्स और स्पीकर्स पर 30% OFF — और आज रात खत्म! 🎧\n\nRockerz, Airdopes, Stone स्पीकर्स — सबसे कम कीमत पर ऑडियो अपग्रेड का मौका। कल पछताने से अच्छा आज ले लो।\n\nकोड: BOAT30 | मिन ₹999\nलिंक बायो में 👆",
+          "hashtags": "#boAt #boAtLifestyle #30PercentOff #HeadphoneDeal #SpeakerSale #AudioDeals #Rockerz #Airdopes #TechDeal #आखिरीमौका"
+        },
+        "te": {
+          "caption": "సమయం అయిపోతోంది! boAt హెడ్‌ఫోన్లు & స్పీకర్లపై 30% OFF — ఈ రాత్రి ముగుస్తుంది! 🎧\n\nRockerz, Airdopes, Stone స్పీకర్లు — అతి తక్కువ ధరలో ఆడియో అప్‌గ్రేడ్ అవకాశం. రేపు బాధపడేకంటే ఈరోజే తీసుకోండి.\n\nకోడ్: BOAT30 | మిన్ ₹999\nబయోలో లింక్ 👆",
+          "hashtags": "#boAt #boAtLifestyle #30PercentOff #HeadphoneDeal #SpeakerSale #AudioDeals #Rockerz #Airdopes #TechDeal #ఆఖరిఅవకాశం"
+        }
+      },
+      "value": {
+        "en": {
+          "caption": "Your ears deserve better — your wallet agrees 🎯\n\n₹1,499 Rockerz → ₹1,049 with BOAT30\n₹2,999 Stone speaker → ₹2,099\n₹1,299 Airdopes → ₹909\n\n30% OFF all boAt headphones & speakers. Premium bass, long battery, sweat-proof — prices that make sense.\n\nMin ₹999 | Code: BOAT30\nLink in bio 👆",
+          "hashtags": "#boAt #AudioSavings #FlatDiscount #Rockerz #Airdopes #StoneSpeaker #TechDeals #SmartShopping #GadgetDeals #BudgetAudio"
+        },
+        "hi": {
+          "caption": "कानों को बेहतर मिले — जेब भी खुश रहे 🎯\n\n₹1,499 Rockerz → ₹1,049 कोड BOAT30 से\n₹2,999 Stone स्पीकर → ₹2,099\n₹1,299 Airdopes → ₹909\n\nboAt हेडफोन्स और स्पीकर्स पर 30% OFF। दमदार बेस, लंबी बैटरी — सब बजट में।\n\nमिन ₹999 | कोड: BOAT30\nलिंक बायो में 👆",
+          "hashtags": "#boAt #AudioSavings #FlatDiscount #Rockerz #Airdopes #StoneSpeaker #TechDeals #SmartShopping #बचत #GadgetDeals"
+        },
+        "te": {
+          "caption": "మీ చెవులకు మంచిది కావాలి — జేబుకూ సరిపోవాలి 🎯\n\n₹1,499 Rockerz → ₹1,049 BOAT30 కోడ్ తో\n₹2,999 Stone స్పీకర్ → ₹2,099\n₹1,299 Airdopes → ₹909\n\nboAt హెడ్‌ఫోన్లు & స్పీకర్లపై 30% OFF. పవర్‌ఫుల్ బేస్, లాంగ్ బ్యాటరీ — అంతా బడ్జెట్‌లో.\n\nమిన్ ₹999 | కోడ్: BOAT30\nబయోలో లింక్ 👆",
+          "hashtags": "#boAt #AudioSavings #FlatDiscount #Rockerz #Airdopes #StoneSpeaker #TechDeals #SmartShopping #ఆదా #GadgetDeals"
+        }
+      },
+      "social_proof": {
+        "en": {
+          "caption": "Not just hype — 8,500+ music lovers grabbed boAt 30% OFF today 🔥\n\nTrending:\n→ Rockerz wireless earbuds\n→ Stone party speakers\n→ Airdopes daily drivers\n→ Bassheads wired classics\n\n8.5K people chose this deal — the sound is real. Code BOAT30, min ₹999.\nLink in bio 👆",
+          "hashtags": "#boAt #TrendingNow #AudioCommunity #Rockerz #Airdopes #StoneSpeaker #MusicLovers #TechTrending #DealOfTheDay #8KShoppers"
+        },
+        "hi": {
+          "caption": "सिर्फ हाइप नहीं — आज 8,500+ म्यूजिक लवर्स ने boAt 30% OFF लपक लिया 🔥\n\nट्रेंडिंग:\n→ Rockerz वायरलेस ईयरबड्स\n→ Stone पार्टी स्पीकर्स\n→ Airdopes डेली ड्राइवर्स\n→ Bassheads वायर्ड क्लासिक्स\n\nजब 8.5K लोग एक डील चुनें, तो साउंड पक्का है। कोड BOAT30, मिन ₹999।\nलिंक बायो में 👆",
+          "hashtags": "#boAt #TrendingNow #AudioCommunity #Rockerz #Airdopes #StoneSpeaker #MusicLovers #TechTrending #DealOfTheDay #ट्रेंडिंग"
+        },
+        "te": {
+          "caption": "హైప్ కాదు — ఈరోజు 8,500+ మంది మ్యూజిక్ లవర్లు boAt 30% OFF తీసుకున్నారు 🔥\n\nట్రెండింగ్:\n→ Rockerz వైర్‌లెస్ ఇయర్‌బడ్స్\n→ Stone పార్టీ స్పీకర్లు\n→ Airdopes డైలీ డ్రైవర్లు\n→ Bassheads వైర్డ్ క్లాసిక్స్\n\n8.5K మంది ఎంచుకుంటే సౌండ్ పక్కా. BOAT30 కోడ్, మిన్ ₹999.\nబయోలో లింక్ 👆",
+          "hashtags": "#boAt #TrendingNow #AudioCommunity #Rockerz #Airdopes #StoneSpeaker #MusicLovers #TechTrending #DealOfTheDay #ట్రెండింగ్"
+        }
+      }
+    }
+  }
+}

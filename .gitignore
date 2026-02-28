@@ -1,0 +1,42 @@
+# ===== Personal / Development Files =====
+CLAUDE-CODE-MASTERCLASS-NOTES.md
+claude code full course
+claude_course_wrapped.txt
+PROJECT-SELECTION-GUIDE.md
+PROJECT-EXPLAINED-SIMPLE.md
+EXECUTION-PLAN.md
+EVALUATION-SCORECARD.md
+CLAUDE.md
+check_copy.py
+check_copy2.py
+GrabOn-VibeCoder-Project-Briefs 1.pdf
+Video Demo.mp4
+
+# Claude Code config
+.claude/
+
+# ===== Dependencies =====
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
+
+# ===== Build Outputs =====
+dashboard/dist/
+
+# ===== IDE =====
+.vscode/
+.idea/
+
+# ===== OS =====
+.DS_Store
+Thumbs.db
+
+# ===== Environment / Secrets =====
+.env
+.env.local
+
+# ===== Logs =====
+*.log

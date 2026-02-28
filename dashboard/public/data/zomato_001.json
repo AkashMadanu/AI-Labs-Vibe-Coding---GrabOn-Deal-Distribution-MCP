@@ -1,0 +1,200 @@
+{
+  "merchant_id": "zomato_001",
+  "merchant_name": "Zomato",
+  "category": "food",
+  "generated_at": "2026-02-27T00:00:00Z",
+  "copy": {
+    "email": {
+      "urgency": {
+        "en": {
+          "subject": "Hurry! 60% Off Your Next Zomato Order Ends Soon",
+          "body": "Your favorite restaurants are calling — and they're 60% cheaper right now. This Zomato deal expires in hours, not days. Whether it's biryani, pizza, or that new Thai place everyone's talking about, use code ZOMATO60 on orders above ₹199 (up to ₹120 off). Your stomach will thank you for not waiting.",
+          "cta": "Order Now"
+        },
+        "hi": {
+          "subject": "जल्दी करो! Zomato पर 60% छूट जल्द खत्म",
+          "body": "आपके पसंदीदा रेस्टोरेंट बुला रहे हैं — और 60% सस्ते में। यह Zomato डील कुछ घंटों में खत्म हो जाएगी। बिरयानी हो, पिज़्ज़ा हो या नया थाई रेस्टोरेंट — कोड ZOMATO60 लगाइए, ₹199 से ऊपर के ऑर्डर पर (₹120 तक छूट)। देर न करें!",
+          "cta": "अभी ऑर्डर करें"
+        },
+        "te": {
+          "subject": "త్వరగా! Zomato 60% ఆఫ్ త్వరలో ముగుస్తుంది",
+          "body": "మీ ఫేవరేట్ రెస్టారెంట్లు పిలుస్తున్నాయి — 60% తక్కువ ధరలో. ఈ Zomato డీల్ కొన్ని గంటల్లో ముగుస్తుంది. బిర్యానీ, పిజ్జా లేదా కొత్త థాయ్ ప్లేస్ — ZOMATO60 కోడ్ వాడండి, ₹199 పైన (₹120 వరకు ఆఫ్). ఆలస్యం చేయకండి!",
+          "cta": "ఇప్పుడే ఆర్డర్ చేయండి"
+        }
+      },
+      "value": {
+        "en": {
+          "subject": "Save Up to ₹120: 60% Off on Zomato Today",
+          "body": "Here's a deal that fills your plate without emptying your wallet. Get 60% off on Zomato — that's up to ₹120 saved on every order above ₹199. From street food to fine dining delivery, every craving is affordable today. Apply code ZOMATO60 at checkout.",
+          "cta": "Save on Food"
+        },
+        "hi": {
+          "subject": "₹120 तक बचाएं: Zomato पर आज 60% छूट",
+          "body": "पेट भी भरो, जेब भी बचाओ। Zomato पर 60% छूट — ₹199 से ऊपर के हर ऑर्डर पर ₹120 तक की बचत। स्ट्रीट फूड से लेकर फाइन डाइनिंग तक, हर क्रेविंग आज किफायती है। चेकआउट पर कोड ZOMATO60 लगाइए।",
+          "cta": "खाने पर बचत करें"
+        },
+        "te": {
+          "subject": "₹120 వరకు ఆదా: Zomato లో 60% తగ్గింపు",
+          "body": "కడుపు నిండాలి, జేబు ఖాళీ కాకూడదు. Zomato లో 60% ఆఫ్ — ₹199 పైన ప్రతి ఆర్డర్ పై ₹120 వరకు ఆదా. స్ట్రీట్ ఫుడ్ నుండి ఫైన్ డైనింగ్ వరకు. ZOMATO60 కోడ్ వాడండి.",
+          "cta": "ఆహారంపై ఆదా చేయండి"
+        }
+      },
+      "social_proof": {
+        "en": {
+          "subject": "50,000+ Orders Today: Zomato 60% Off Is Live",
+          "body": "Everyone's ordering in today — over 50,000 Zomato orders have been placed with 60% off already. The top picks? Butter chicken, Margherita pizza, and dum biryani. Use code ZOMATO60 on orders above ₹199 (up to ₹120 off). Don't cook tonight.",
+          "cta": "Join the Feast"
+        },
+        "hi": {
+          "subject": "आज 50,000+ ऑर्डर: Zomato 60% छूट लाइव",
+          "body": "आज सब ऑर्डर कर रहे हैं — 50,000 से ज्यादा Zomato ऑर्डर 60% छूट पर हो चुके हैं। टॉप पिक्स? बटर चिकन, मार्गरीटा पिज़्ज़ा, दम बिरयानी। कोड ZOMATO60, ₹199+ ऑर्डर पर (₹120 तक छूट)। आज खाना मत बनाओ।",
+          "cta": "दावत में शामिल हों"
+        },
+        "te": {
+          "subject": "ఈరోజు 50,000+ ఆర్డర్లు: Zomato 60% ఆఫ్ లైవ్",
+          "body": "అందరూ ఆర్డర్ చేస్తున్నారు — 50,000 పైగా Zomato ఆర్డర్లు 60% ఆఫ్ తో అయ్యాయి. టాప్ పిక్స్? బటర్ చికెన్, పిజ్జా, బిర్యానీ. ZOMATO60 కోడ్, ₹199+ (₹120 వరకు ఆఫ్). ఈరోజు వంట వద్దు.",
+          "cta": "విందులో చేరండి"
+        }
+      }
+    },
+    "whatsapp": {
+      "urgency": {
+        "en": "🍕 Ending soon! 60% OFF on Zomato. Code: ZOMATO60 (min ₹199, save up to ₹120). Order your fav food before this deal disappears! 🏃",
+        "hi": "🍕 जल्दी करो! Zomato पर 60% OFF। कोड: ZOMATO60 (₹199+, ₹120 तक बचत)। डील खत्म होने से पहले ऑर्डर करो! 🏃",
+        "te": "🍕 త్వరగా! Zomato 60% OFF. కోడ్: ZOMATO60 (₹199+, ₹120 వరకు ఆదా). డీల్ ముగియకముందే ఆర్డర్ చేయండి! 🏃"
+      },
+      "value": {
+        "en": "💰 60% OFF Zomato! That ₹350 biryani? Now just ₹199. Code: ZOMATO60, min ₹199 (up to ₹120 saved). Eat well, spend less 🍛",
+        "hi": "💰 Zomato पर 60% OFF! ₹350 की बिरयानी अब ₹199 में। कोड: ZOMATO60, मिन ₹199 (₹120 तक बचत)। खाओ मस्त, खर्चा कम 🍛",
+        "te": "💰 Zomato 60% OFF! ₹350 బిర్యానీ ఇప్పుడు ₹199. కోడ్: ZOMATO60, మిన్ ₹199 (₹120 వరకు ఆదా). బాగా తినండి, తక్కువ ఖర్చు 🍛"
+      },
+      "social_proof": {
+        "en": "🔥 50K+ ordered on Zomato today with 60% OFF! Top: biryani, pizza, butter chicken. Code: ZOMATO60, min ₹199. What's your pick? 🍗",
+        "hi": "🔥 आज 50K+ ने Zomato पर 60% OFF से ऑर्डर किया! टॉप: बिरयानी, पिज़्ज़ा, बटर चिकन। कोड: ZOMATO60, ₹199+। तुम क्या लोगे? 🍗",
+        "te": "🔥 ఈరోజు 50K+ మంది Zomato 60% OFF తో ఆర్డర్ చేశారు! టాప్: బిర్యానీ, పిజ్జా. కోడ్: ZOMATO60, ₹199+. మీరేం ఆర్డర్ చేస్తారు? 🍗"
+      }
+    },
+    "push_notification": {
+      "urgency": {
+        "en": {
+          "title": "🍕 60% Off Zomato — Ending in Hours!",
+          "body": "Your biryani craving won't wait. Code ZOMATO60, orders ₹199+. Up to ₹120 off. Order now!"
+        },
+        "hi": {
+          "title": "🍕 Zomato 60% OFF — कुछ घंटों में खत्म!",
+          "body": "बिरयानी की क्रेविंग रुकेगी नहीं। कोड ZOMATO60, ₹199+ ऑर्डर। ₹120 तक बचत।"
+        },
+        "te": {
+          "title": "🍕 Zomato 60% OFF — కొన్ని గంటల్లో ముగుస్తుంది!",
+          "body": "బిర్యానీ కోరిక ఆగదు. ZOMATO60 కోడ్, ₹199+ ఆర్డర్. ₹120 వరకు ఆదా."
+        }
+      },
+      "value": {
+        "en": {
+          "title": "💰 ₹120 Off Your Zomato Order Today",
+          "body": "60% off food delivery. That ₹350 meal now costs ₹199. Code ZOMATO60. Eat smart."
+        },
+        "hi": {
+          "title": "💰 आज Zomato ऑर्डर पर ₹120 छूट",
+          "body": "फूड डिलीवरी पर 60% छूट। ₹350 का खाना अब ₹199 में। कोड ZOMATO60।"
+        },
+        "te": {
+          "title": "💰 Zomato ఆర్డర్ పై ₹120 ఆఫ్",
+          "body": "ఫుడ్ డెలివరీ 60% ఆఫ్. ₹350 భోజనం ఇప్పుడు ₹199. ZOMATO60 కోడ్."
+        }
+      },
+      "social_proof": {
+        "en": {
+          "title": "🔥 50K+ Ordered on Zomato Today!",
+          "body": "The city is ordering in with 60% off. Top: biryani & pizza. Code ZOMATO60, min ₹199."
+        },
+        "hi": {
+          "title": "🔥 आज 50K+ ने Zomato पर ऑर्डर किया!",
+          "body": "पूरा शहर 60% छूट पर ऑर्डर कर रहा है। टॉप: बिरयानी और पिज़्ज़ा। कोड ZOMATO60।"
+        },
+        "te": {
+          "title": "🔥 ఈరోజు 50K+ మంది Zomato ఆర్డర్ చేశారు!",
+          "body": "నగరమంతా 60% ఆఫ్ తో ఆర్డర్ చేస్తోంది. టాప్: బిర్యానీ & పిజ్జా. ZOMATO60 కోడ్."
+        }
+      }
+    },
+    "glance_lockscreen": {
+      "urgency": {
+        "en": "Zomato 60% OFF ending soon. Code ZOMATO60 on orders Rs.199+, save up to Rs.120. Order your favorite food before time runs out.",
+        "hi": "Zomato 60% OFF जल्द खत्म। कोड ZOMATO60, Rs.199+ ऑर्डर पर Rs.120 तक बचत। समय निकलने से पहले ऑर्डर करो।",
+        "te": "Zomato 60% OFF త్వరలో ముగుస్తుంది. ZOMATO60 కోడ్, Rs.199+ ఆర్డర్ పై Rs.120 వరకు ఆదా. సమయం ముగియకముందే ఆర్డర్ చేయండి."
+      },
+      "value": {
+        "en": "Save up to Rs.120 on Zomato. Flat 60% off food delivery today. Code ZOMATO60 on orders above Rs.199. Your next meal costs less.",
+        "hi": "Zomato पर Rs.120 तक बचत। आज फूड डिलीवरी पर 60% छूट। कोड ZOMATO60, Rs.199+ ऑर्डर पर। अगला खाना सस्ता।",
+        "te": "Zomato లో Rs.120 వరకు ఆదా. ఫుడ్ డెలివరీ 60% ఆఫ్. ZOMATO60 కోడ్, Rs.199+ ఆర్డర్లపై. తదుపరి భోజనం తక్కువ ధరలో."
+      },
+      "social_proof": {
+        "en": "50,000 people ordered on Zomato today with 60% off. Biryani and pizza are trending. Code ZOMATO60, min Rs.199 order.",
+        "hi": "आज 50,000 लोगों ने Zomato पर 60% छूट से ऑर्डर किया। बिरयानी और पिज़्ज़ा ट्रेंडिंग। कोड ZOMATO60, मिन Rs.199।",
+        "te": "ఈరోజు 50,000 మంది Zomato లో 60% ఆఫ్ తో ఆర్డర్ చేశారు. బిర్యానీ & పిజ్జా ట్రెండింగ్. ZOMATO60 కోడ్, మిన్ Rs.199."
+      }
+    },
+    "payu_checkout_banner": {
+      "urgency": {
+        "en": "Zomato 60% OFF — Ending Soon!",
+        "hi": "Zomato 60% OFF — जल्द खत्म!",
+        "te": "Zomato 60% OFF — త్వరలో ముగుస్తుంది!"
+      },
+      "value": {
+        "en": "Use ZOMATO60 — Save ₹120 on Food",
+        "hi": "ZOMATO60 लगाएं — ₹120 बचाएं",
+        "te": "ZOMATO60 వాడండి — ₹120 ఆదా"
+      },
+      "social_proof": {
+        "en": "50K+ ordered with Zomato 60% OFF",
+        "hi": "50K+ ने Zomato 60% OFF से ऑर्डर किया",
+        "te": "50K+ మంది Zomato 60% OFF ఆర్డర్ చేశారు"
+      }
+    },
+    "instagram": {
+      "urgency": {
+        "en": {
+          "caption": "Your fridge is empty but Zomato has you covered 🍕\n\n60% OFF everything — biryani, pizza, burgers, rolls. Code ZOMATO60, min ₹199 (save up to ₹120). But hurry, this deal disappears soon!\n\nStop cooking. Start ordering.\nLink in bio 👆",
+          "hashtags": "#ZomatoOffer #60PercentOff #FoodDeal #OrderNow #Zomato #FoodDelivery #Biryani #Pizza #DealOfTheDay #FoodLovers #HurryUp #LimitedOffer"
+        },
+        "hi": {
+          "caption": "फ्रिज खाली है पर Zomato है ना 🍕\n\nसब कुछ 60% OFF — बिरयानी, पिज़्ज़ा, बर्गर, रोल। कोड ZOMATO60, ₹199+ (₹120 तक बचत)। पर जल्दी करो, डील खत्म होने वाली है!\n\nखाना बनाना छोड़ो। ऑर्डर करो।\nलिंक बायो में 👆",
+          "hashtags": "#ZomatoOffer #60PercentOff #FoodDeal #OrderNow #Zomato #FoodDelivery #Biryani #Pizza #DealOfTheDay #FoodLovers"
+        },
+        "te": {
+          "caption": "ఫ్రిజ్ ఖాళీగా ఉంది కానీ Zomato ఉంది కదా 🍕\n\nఅంతా 60% OFF — బిర్యానీ, పిజ్జా, బర్గర్లు, రోల్స్. ZOMATO60 కోడ్, ₹199+ (₹120 వరకు ఆదా). త్వరగా, డీల్ ముగుస్తుంది!\n\nవంట మానేయండి. ఆర్డర్ చేయండి.\nబయోలో లింక్ 👆",
+          "hashtags": "#ZomatoOffer #60PercentOff #FoodDeal #OrderNow #Zomato #FoodDelivery #Biryani #Pizza #DealOfTheDay #FoodLovers"
+        }
+      },
+      "value": {
+        "en": {
+          "caption": "The math on tonight's dinner 🧮\n\n₹350 biryani → ₹199 with ZOMATO60\n₹299 pizza → ₹179\n₹250 burger combo → ₹150\n\nFlat 60% OFF on Zomato (up to ₹120 saved per order). Min ₹199. Eat better for less tonight.\nLink in bio 👆",
+          "hashtags": "#ZomatoSavings #FoodDeals #60Off #Zomato #FoodDelivery #EatSmart #BudgetEats #DinnerPlans #FoodLovers #DealAlert"
+        },
+        "hi": {
+          "caption": "आज के डिनर का हिसाब 🧮\n\n₹350 बिरयानी → ₹199 ZOMATO60 से\n₹299 पिज़्ज़ा → ₹179\n₹250 बर्गर कॉम्बो → ₹150\n\nZomato पर 60% OFF (₹120 तक बचत)। मिन ₹199। कम खर्च में बढ़िया खाना।\nलिंक बायो में 👆",
+          "hashtags": "#ZomatoSavings #FoodDeals #60Off #Zomato #FoodDelivery #EatSmart #BudgetEats #DinnerPlans #FoodLovers #बचत"
+        },
+        "te": {
+          "caption": "ఈ రాత్రి డిన్నర్ లెక్క 🧮\n\n₹350 బిర్యానీ → ₹199 ZOMATO60 తో\n₹299 పిజ్జా → ₹179\n₹250 బర్గర్ కాంబో → ₹150\n\nZomato 60% OFF (₹120 వరకు ఆదా). మిన్ ₹199. తక్కువ ఖర్చులో మంచి భోజనం.\nబయోలో లింక్ 👆",
+          "hashtags": "#ZomatoSavings #FoodDeals #60Off #Zomato #FoodDelivery #EatSmart #BudgetEats #DinnerPlans #FoodLovers #ఆదా"
+        }
+      },
+      "social_proof": {
+        "en": {
+          "caption": "50,000+ people already ordered on Zomato today 🔥\n\nThe most ordered:\n→ Dum biryani\n→ Margherita pizza\n→ Butter chicken\n→ Chicken rolls\n\nAll at 60% off. Code ZOMATO60, min ₹199 (save up to ₹120). What's your order tonight?\nLink in bio 👆",
+          "hashtags": "#ZomatoTrending #FoodCommunity #50KOrders #Zomato #FoodDelivery #Biryani #Pizza #ButterChicken #DealOfTheDay #FoodLovers"
+        },
+        "hi": {
+          "caption": "आज 50,000+ लोगों ने Zomato पर ऑर्डर किया 🔥\n\nसबसे ज्यादा ऑर्डर:\n→ दम बिरयानी\n→ मार्गरीटा पिज़्ज़ा\n→ बटर चिकन\n→ चिकन रोल\n\n60% छूट पर। कोड ZOMATO60, ₹199+। तुम आज क्या खाओगे?\nलिंक बायो में 👆",
+          "hashtags": "#ZomatoTrending #FoodCommunity #50KOrders #Zomato #FoodDelivery #Biryani #Pizza #ButterChicken #DealOfTheDay #ट्रेंडिंग"
+        },
+        "te": {
+          "caption": "ఈరోజు 50,000+ మంది Zomato లో ఆర్డర్ చేశారు 🔥\n\nఎక్కువ ఆర్డర్ అయినవి:\n→ దమ్ బిర్యానీ\n→ మార్గరీటా పిజ్జా\n→ బటర్ చికెన్\n→ చికెన్ రోల్స్\n\n60% ఆఫ్. ZOMATO60 కోడ్, ₹199+. మీరు ఈరోజు ఏం తింటారు?\nబయోలో లింక్ 👆",
+          "hashtags": "#ZomatoTrending #FoodCommunity #50KOrders #Zomato #FoodDelivery #Biryani #Pizza #ButterChicken #DealOfTheDay #ట్రెండింగ్"
+        }
+      }
+    }
+  }
+}

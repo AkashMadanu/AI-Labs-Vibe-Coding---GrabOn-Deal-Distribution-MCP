@@ -1,0 +1,200 @@
+{
+  "merchant_id": "nykaa_001",
+  "merchant_name": "Nykaa",
+  "category": "health",
+  "generated_at": "2026-02-27T00:00:00Z",
+  "copy": {
+    "email": {
+      "urgency": {
+        "en": {
+          "subject": "Ending Soon: 20% Off Beauty Essentials on Nykaa",
+          "body": "Time is running out on Nykaa's 20% off beauty and wellness sale. Your favourite skincare, makeup, and haircare products won't stay at this price much longer. From serums to lipsticks, everything you've wishlisted is 20% cheaper right now. Use code NYKAA20 on orders above ₹599. Don't miss your glow-up moment.",
+          "cta": "Shop Before It Ends"
+        },
+        "hi": {
+          "subject": "जल्दी करो: Nykaa पर ब्यूटी पर 20% छूट",
+          "body": "Nykaa की 20% छूट वाली ब्यूटी सेल खत्म होने वाली है। स्किनकेयर, मेकअप, हेयरकेयर — जो भी विशलिस्ट में है, सब अभी 20% सस्ता। सीरम से लिपस्टिक तक, यह कीमत फिर नहीं मिलेगी। कोड NYKAA20, ₹599+ ऑर्डर पर। अपना ग्लो-अप मिस मत करो।",
+          "cta": "अभी खरीदें"
+        },
+        "te": {
+          "subject": "త్వరపడండి: Nykaa బ్యూటీపై 20% తగ్గింపు",
+          "body": "Nykaa 20% తగ్గింపు బ్యూటీ సేల్ ముగుస్తోంది. స్కిన్‌కేర్, మేకప్, హెయిర్‌కేర్ — విష్‌లిస్ట్‌లో ఉన్నవన్నీ 20% తక్కువ ధరలో. సీరమ్ నుండి లిప్‌స్టిక్ వరకు, ఈ ధర మళ్ళీ రాదు. NYKAA20 కోడ్, ₹599+ ఆర్డర్లపై. మీ గ్లో-అప్ మిస్ అవ్వకండి.",
+          "cta": "ఇప్పుడే కొనండి"
+        }
+      },
+      "value": {
+        "en": {
+          "subject": "Flat 20% Off Beauty at Nykaa — Smart Savings",
+          "body": "Your beauty routine just got 20% more affordable. Nykaa is offering flat 20% off across beauty and wellness — skincare serums, foundation, hair oils, and more. That ₹1,200 serum? Now just ₹960. Apply code NYKAA20 on orders above ₹599. Excludes luxury brands. Stock up on your essentials at the best price this month.",
+          "cta": "Save 20% on Beauty"
+        },
+        "hi": {
+          "subject": "Nykaa पर ब्यूटी पर सीधे 20% छूट — बचत",
+          "body": "आपकी ब्यूटी रूटीन अब 20% सस्ती। Nykaa पर ब्यूटी और वेलनेस पर फ्लैट 20% छूट — स्किनकेयर सीरम, फाउंडेशन, हेयर ऑयल। वो ₹1,200 का सीरम? अब सिर्फ ₹960। कोड NYKAA20, ₹599+ ऑर्डर पर। लग्ज़री ब्रांड्स शामिल नहीं। इस महीने बेस्ट कीमत पर स्टॉक करो।",
+          "cta": "20% बचत पाएं"
+        },
+        "te": {
+          "subject": "Nykaa బ్యూటీపై ఫ్లాట్ 20% ఆఫ్ — ఆదా",
+          "body": "మీ బ్యూటీ రొటీన్ ఇప్పుడు 20% తక్కువ ఖర్చు. Nykaa లో బ్యూటీ & వెల్‌నెస్‌పై ఫ్లాట్ 20% తగ్గింపు — స్కిన్‌కేర్ సీరమ్, ఫౌండేషన్, హెయిర్ ఆయిల్. ₹1,200 సీరమ్? ఇప్పుడు ₹960. NYKAA20 కోడ్, ₹599+ ఆర్డర్లపై. లగ్జరీ బ్రాండ్లు కాదు. ఈ నెల బెస్ట్ ధర.",
+          "cta": "20% ఆదా పొందండి"
+        }
+      },
+      "social_proof": {
+        "en": {
+          "subject": "15,000+ Women Chose Nykaa 20% Off Today",
+          "body": "You're in good company. Over 15,000 beauty lovers have already shopped Nykaa's 20% off sale today. Bestsellers flying off shelves: vitamin C serums, matte lipsticks, and hair repair masks. Apply code NYKAA20 on orders above ₹599. See what everyone's adding to cart.",
+          "cta": "Shop Bestsellers"
+        },
+        "hi": {
+          "subject": "15,000+ महिलाओं ने Nykaa 20% छूट चुनी",
+          "body": "आप अकेली नहीं हैं। आज 15,000+ ब्यूटी लवर्स ने Nykaa की 20% सेल से शॉपिंग की। बेस्टसेलर्स: विटामिन C सीरम, मैट लिपस्टिक, हेयर रिपेयर मास्क। कोड NYKAA20, ₹599+ ऑर्डर। देखो सब क्या-क्या ले रहे हैं।",
+          "cta": "बेस्टसेलर्स देखें"
+        },
+        "te": {
+          "subject": "15,000+ మంది Nykaa 20% ఆఫ్ ఎంచుకున్నారు",
+          "body": "మీరు ఒంటరి కాదు. ఈరోజు 15,000+ బ్యూటీ లవర్స్ Nykaa 20% సేల్‌లో షాపింగ్ చేశారు. బెస్ట్‌సెల్లర్లు: విటమిన్ C సీరమ్, మ్యాట్ లిప్‌స్టిక్, హెయిర్ మాస్క్. NYKAA20 కోడ్, ₹599+ ఆర్డర్లపై. అందరూ ఏం కొంటున్నారో చూడండి.",
+          "cta": "బెస్ట్‌సెల్లర్స్ చూడండి"
+        }
+      }
+    },
+    "whatsapp": {
+      "urgency": {
+        "en": "⏰ Nykaa 20% OFF beauty sale ending soon! Code: NYKAA20 (min ₹599). Your fav serums & lipsticks won't wait — grab them now! 💄",
+        "hi": "⏰ Nykaa ब्यूटी सेल 20% OFF जल्द खत्म! कोड: NYKAA20 (मिन ₹599)। सीरम और लिपस्टिक रुकेंगे नहीं — अभी ले लो! 💄",
+        "te": "⏰ Nykaa బ్యూటీ సేల్ 20% OFF త్వరలో ముగుస్తుంది! కోడ్: NYKAA20 (మిన్ ₹599). సీరమ్ & లిప్‌స్టిక్ ఆగవు — ఇప్పుడే కొనండి! 💄"
+      },
+      "value": {
+        "en": "💰 Flat 20% OFF on Nykaa! ₹1,200 serum now ₹960. Code: NYKAA20, min ₹599. Your beauty routine, now budget-friendly 💅",
+        "hi": "💰 Nykaa पर फ्लैट 20% OFF! ₹1,200 का सीरम अब ₹960। कोड: NYKAA20, मिन ₹599। ब्यूटी रूटीन अब बजट में 💅",
+        "te": "💰 Nykaa లో ఫ్లాట్ 20% OFF! ₹1,200 సీరమ్ ఇప్పుడు ₹960. కోడ్: NYKAA20, మిన్ ₹599. బ్యూటీ ఇప్పుడు బడ్జెట్‌లో 💅"
+      },
+      "social_proof": {
+        "en": "🔥 15K+ beauty lovers shopped Nykaa 20% OFF today! Trending: vitamin C serums & matte lips. Code: NYKAA20, min ₹599. Join them! 💋",
+        "hi": "🔥 15K+ ब्यूटी लवर्स ने आज Nykaa 20% OFF शॉपिंग की! ट्रेंडिंग: विटामिन C सीरम। कोड: NYKAA20, मिन ₹599। तुम भी करो! 💋",
+        "te": "🔥 15K+ మంది Nykaa 20% OFF తో షాపింగ్ చేశారు! ట్రెండింగ్: విటమిన్ C సీరమ్. కోడ్: NYKAA20, మిన్ ₹599. మీరూ చేరండి! 💋"
+      }
+    },
+    "push_notification": {
+      "urgency": {
+        "en": {
+          "title": "⏰ Beauty Sale Ending — Nykaa 20% Off!",
+          "body": "Serums, lipsticks, hair masks — all 20% off, but not for long. Code NYKAA20, min ₹599. Shop now!"
+        },
+        "hi": {
+          "title": "⏰ ब्यूटी सेल खत्म हो रही — Nykaa 20% छूट!",
+          "body": "सीरम, लिपस्टिक, हेयर मास्क — सब 20% सस्ते, पर ज्यादा देर नहीं। कोड NYKAA20, मिन ₹599।"
+        },
+        "te": {
+          "title": "⏰ బ్యూటీ సేల్ ముగుస్తోంది — Nykaa 20% ఆఫ్!",
+          "body": "సీరమ్, లిప్‌స్టిక్, హెయిర్ మాస్క్ — అన్నీ 20% తక్కువ. NYKAA20 కోడ్, మిన్ ₹599. ఇప్పుడే కొనండి!"
+        }
+      },
+      "value": {
+        "en": {
+          "title": "💰 Save 20% on Beauty — Nykaa Sale!",
+          "body": "₹1,200 serum now ₹960. Flat 20% off beauty and wellness. Code NYKAA20, orders ₹599+."
+        },
+        "hi": {
+          "title": "💰 ब्यूटी पर 20% बचाओ — Nykaa सेल!",
+          "body": "₹1,200 का सीरम अब ₹960। फ्लैट 20% छूट ब्यूटी पर। कोड NYKAA20, ₹599+ ऑर्डर।"
+        },
+        "te": {
+          "title": "💰 బ్యూటీపై 20% ఆదా — Nykaa సేల్!",
+          "body": "₹1,200 సీరమ్ ఇప్పుడు ₹960. ఫ్లాట్ 20% తగ్గింపు. NYKAA20 కోడ్, ₹599+ ఆర్డర్లపై."
+        }
+      },
+      "social_proof": {
+        "en": {
+          "title": "🔥 15,000+ Chose Nykaa 20% Off Today!",
+          "body": "Vitamin C serums and matte lipsticks trending. Use NYKAA20, min ₹599. See what everyone loves!"
+        },
+        "hi": {
+          "title": "🔥 15,000+ ने आज Nykaa 20% छूट चुनी!",
+          "body": "विटामिन C सीरम और मैट लिपस्टिक ट्रेंडिंग। कोड NYKAA20, मिन ₹599। सबकी पसंद!"
+        },
+        "te": {
+          "title": "🔥 15,000+ మంది Nykaa 20% ఆఫ్ ఎంచుకున్నారు!",
+          "body": "విటమిన్ C సీరమ్, మ్యాట్ లిప్‌స్టిక్ ట్రెండింగ్. NYKAA20 కోడ్, మిన్ ₹599. అందరి ఇష్టం!"
+        }
+      }
+    },
+    "glance_lockscreen": {
+      "urgency": {
+        "en": "Nykaa 20% OFF beauty and wellness ends soon. Code NYKAA20 on orders above Rs.599. Serums, lipsticks, hair masks — all at reduced prices.",
+        "hi": "Nykaa ब्यूटी पर 20% OFF जल्द खत्म। कोड NYKAA20, Rs.599+ ऑर्डर पर। सीरम, लिपस्टिक, हेयर मास्क — सब सस्ते में।",
+        "te": "Nykaa బ్యూటీపై 20% OFF త్వరలో ముగుస్తుంది. NYKAA20 కోడ్, Rs.599+ ఆర్డర్లపై. సీరమ్, లిప్‌స్టిక్, హెయిర్ మాస్క్ — తక్కువ ధరలో."
+      },
+      "value": {
+        "en": "Flat 20% OFF on Nykaa beauty products. A Rs.1,200 serum now costs Rs.960. Apply code NYKAA20 on orders above Rs.599. Best beauty prices.",
+        "hi": "Nykaa ब्यूटी प्रोडक्ट्स पर सीधे 20% छूट। Rs.1,200 का सीरम अब Rs.960। कोड NYKAA20, Rs.599+ ऑर्डर पर। बेस्ट कीमत।",
+        "te": "Nykaa బ్యూటీ ప్రొడక్ట్స్‌పై ఫ్లాట్ 20% OFF. Rs.1,200 సీరమ్ ఇప్పుడు Rs.960. NYKAA20 కోడ్, Rs.599+ ఆర్డర్లపై. బెస్ట్ ధరలు."
+      },
+      "social_proof": {
+        "en": "15,000 beauty lovers grabbed Nykaa 20% OFF today. Trending: vitamin C serums, matte lipsticks. Code NYKAA20, min order Rs.599.",
+        "hi": "आज 15,000 ब्यूटी लवर्स ने Nykaa 20% OFF लिया। ट्रेंडिंग: विटामिन C सीरम, मैट लिपस्टिक। कोड NYKAA20, मिन Rs.599।",
+        "te": "ఈరోజు 15,000 మంది Nykaa 20% OFF తీసుకున్నారు. ట్రెండింగ్: విటమిన్ C సీరమ్, మ్యాట్ లిప్‌స్టిక్. NYKAA20 కోడ్, మిన్ Rs.599."
+      }
+    },
+    "payu_checkout_banner": {
+      "urgency": {
+        "en": "Nykaa 20% OFF — Sale Ending Soon!",
+        "hi": "Nykaa 20% OFF — सेल जल्द खत्म!",
+        "te": "Nykaa 20% OFF — సేల్ త్వరలో ముగుస్తుంది!"
+      },
+      "value": {
+        "en": "Apply NYKAA20 — Save 20% on Beauty",
+        "hi": "NYKAA20 लगाएं — ब्यूटी पर 20% बचाएं",
+        "te": "NYKAA20 వాడండి — బ్యూటీ 20% ఆదా"
+      },
+      "social_proof": {
+        "en": "15K+ chose Nykaa 20% OFF today",
+        "hi": "15K+ ने आज Nykaa 20% OFF चुना",
+        "te": "15K+ మంది Nykaa 20% OFF ఎంచుకున్నారు"
+      }
+    },
+    "instagram": {
+      "urgency": {
+        "en": {
+          "caption": "Your glow-up window is closing! 🕐\n\nNykaa dropped 20% OFF on beauty & wellness — ending SOON. Serums, lipsticks, hair masks — your wishlist is cheaper now.\n\nDon't scroll past your best skin day.\nCode: NYKAA20 | Min: ₹599\nLink in bio 👆",
+          "hashtags": "#NykaaSale #20PercentOff #BeautyDeal #LastChance #SkincareRoutine #Nykaa #MakeupSale #GlowUp #BeautyFinds #DealOfTheDay #BeautyLovers"
+        },
+        "hi": {
+          "caption": "ग्लो-अप का मौका निकल रहा है! 🕐\n\nNykaa पर ब्यूटी और वेलनेस पर 20% OFF — और जल्द खत्म! सीरम, लिपस्टिक, हेयर मास्क, फाउंडेशन — विशलिस्ट की हर चीज़ सस्ती।\n\nस्क्रॉल करके मत निकलो, ये कीमत फिर नहीं मिलेगी।\nकोड: NYKAA20 | मिन ₹599\nलग्ज़री ब्रांड्स शामिल नहीं।\nलिंक बायो में 👆",
+          "hashtags": "#NykaaSale #20PercentOff #BeautyDeal #आखिरीमौका #SkincareRoutine #Nykaa #MakeupSale #GlowUp #BeautyFinds #DealOfTheDay"
+        },
+        "te": {
+          "caption": "మీ గ్లో-అప్ అవకాశం తగ్గిపోతోంది! 🕐\n\nNykaa లో బ్యూటీ & వెల్‌నెస్‌పై 20% OFF — త్వరలో ముగుస్తుంది! సీరమ్, లిప్‌స్టిక్, హెయిర్ మాస్క్, ఫౌండేషన్ — విష్‌లిస్ట్‌లో ఉన్నవన్నీ తక్కువ ధరలో.\n\nస్క్రోల్ చేసి వెళ్ళకండి, ఈ ధర మళ్ళీ రాదు.\nకోడ్: NYKAA20 | మిన్ ₹599\nలగ్జరీ బ్రాండ్లు కాదు.\nబయోలో లింక్ 👆",
+          "hashtags": "#NykaaSale #20PercentOff #BeautyDeal #ఆఖరిఅవకాశం #SkincareRoutine #Nykaa #MakeupSale #GlowUp #BeautyFinds #DealOfTheDay"
+        }
+      },
+      "value": {
+        "en": {
+          "caption": "Beauty math that works for your wallet 💅\n\n₹1,200 vitamin C serum → ₹960 with NYKAA20\n₹800 matte lipstick → ₹640\n₹1,500 hair repair mask → ₹1,200\n\nFlat 20% OFF Nykaa beauty & wellness. Pay less for the glow.\n\nMin ₹599 | Code: NYKAA20\nLink in bio 👆",
+          "hashtags": "#NykaaSale #BeautySavings #SkincareDeals #Nykaa #SmartBeauty #MakeupOnBudget #GlowUp #BeautyRoutine #DealAlert #SkincareLovers"
+        },
+        "hi": {
+          "caption": "ब्यूटी का गणित जो जेब पर हल्का 💅\n\n₹1,200 विटामिन C सीरम → ₹960 कोड NYKAA20 से\n₹800 मैट लिपस्टिक → ₹640\n₹1,500 हेयर मास्क → ₹1,200\n\nNykaa पर ब्यूटी और वेलनेस पर 20% OFF। स्किनकेयर से मेकअप तक — ग्लो अब सस्ते में।\n\nमिन ₹599 | लग्ज़री शामिल नहीं\nकोड: NYKAA20\nलिंक बायो में 👆",
+          "hashtags": "#NykaaSale #BeautySavings #SkincareDeals #Nykaa #SmartBeauty #MakeupOnBudget #GlowUp #BeautyRoutine #DealAlert #बचत"
+        },
+        "te": {
+          "caption": "జేబుకు తగిన బ్యూటీ లెక్క 💅\n\n₹1,200 విటమిన్ C సీరమ్ → ₹960 NYKAA20 కోడ్ తో\n₹800 మ్యాట్ లిప్‌స్టిక్ → ₹640\n₹1,500 హెయిర్ మాస్క్ → ₹1,200\n\nNykaa లో బ్యూటీ & వెల్‌నెస్‌పై 20% OFF. స్కిన్‌కేర్ నుండి మేకప్ వరకు — గ్లో ఇప్పుడు తక్కువ ధరలో.\n\nమిన్ ₹599 | లగ్జరీ కాదు\nకోడ్: NYKAA20\nబయోలో లింక్ 👆",
+          "hashtags": "#NykaaSale #BeautySavings #SkincareDeals #Nykaa #SmartBeauty #MakeupOnBudget #GlowUp #BeautyRoutine #DealAlert #ఆదా"
+        }
+      },
+      "social_proof": {
+        "en": {
+          "caption": "15,000+ beauty lovers can't all be wrong 💄\n\nNykaa's 20% OFF sale is THE beauty event today. Here's what's trending:\n→ Vitamin C serums\n→ Matte nude lipsticks\n→ Hair repair masks\n→ Hydrating sheet masks\n\nThe beauty community has spoken. Code NYKAA20, min ₹599.\nLink in bio 👆",
+          "hashtags": "#NykaaSale #TrendingBeauty #BeautyCommunity #Nykaa #SkincareAddict #MakeupTrends #15KBeautyLovers #GlowUp #DealOfTheDay #BeautyInspo"
+        },
+        "hi": {
+          "caption": "15,000+ ब्यूटी लवर्स गलत नहीं हो सकतीं 💄\n\nNykaa की 20% OFF सेल आज की सबसे बड़ी ब्यूटी इवेंट। ट्रेंडिंग:\n→ विटामिन C सीरम\n→ मैट न्यूड लिपस्टिक\n→ हेयर रिपेयर मास्क\n→ हाइड्रेटिंग शीट मास्क\n\nब्यूटी कम्युनिटी ने चुन लिया। कोड NYKAA20, मिन ₹599।\nलिंक बायो में 👆",
+          "hashtags": "#NykaaSale #TrendingBeauty #BeautyCommunity #Nykaa #SkincareAddict #MakeupTrends #GlowUp #DealOfTheDay #BeautyInspo #ट्रेंडिंग"
+        },
+        "te": {
+          "caption": "15,000+ బ్యూటీ లవర్స్ తప్పు చెప్పరు 💄\n\nNykaa 20% OFF సేల్ ఈరోజు అతిపెద్ద బ్యూటీ ఈవెంట్. ట్రెండింగ్:\n→ విటమిన్ C సీరమ్\n→ మ్యాట్ న్యూడ్ లిప్‌స్టిక్\n→ హెయిర్ రిపేర్ మాస్క్\n→ హైడ్రేటింగ్ షీట్ మాస్క్\n\nబ్యూటీ కమ్యూనిటీ ఎంపిక. NYKAA20 కోడ్, మిన్ ₹599.\nబయోలో లింక్ 👆",
+          "hashtags": "#NykaaSale #TrendingBeauty #BeautyCommunity #Nykaa #SkincareAddict #MakeupTrends #GlowUp #DealOfTheDay #BeautyInspo #ట్రెండింగ్"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,200 @@
+{
+  "merchant_id": "myntra_001",
+  "merchant_name": "Myntra",
+  "category": "fashion",
+  "generated_at": "2026-02-27T00:00:00Z",
+  "copy": {
+    "email": {
+      "urgency": {
+        "en": {
+          "subject": "Only 4 Hours Left: 40% Off Everything on Myntra",
+          "body": "The clock is ticking! Myntra's massive 40% off sale ends in just 4 hours. Your favorite styles from top brands are flying off the shelves — once they're gone, they're gone. Use code STYLE40 on orders above ₹799 and refresh your wardrobe before midnight. Don't let this one slip away.",
+          "cta": "Shop Before It's Gone"
+        },
+        "hi": {
+          "subject": "सिर्फ 4 घंटे बाकी: Myntra पर 40% छूट",
+          "body": "जल्दी कीजिए! Myntra की 40% छूट वाली सेल बस 4 घंटे में खत्म हो रही है। टॉप ब्रांड्स के आपके पसंदीदा स्टाइल तेजी से बिक रहे हैं। कोड STYLE40 लगाइए, ₹799 से ऊपर के ऑर्डर पर। यह मौका हाथ से मत जाने दीजिए!",
+          "cta": "अभी खरीदें"
+        },
+        "te": {
+          "subject": "కేవలం 4 గంటలు మాత్రమే: Myntra 40% తగ్గింపు",
+          "body": "ఆలస్యం చేయకండి! Myntra 40% తగ్గింపు సేల్ కేవలం 4 గంటల్లో ముగుస్తుంది. టాప్ బ్రాండ్ల స్టైల్స్ వేగంగా అమ్ముడవుతున్నాయి. STYLE40 కోడ్ వాడండి, ₹799 పైన ఆర్డర్లపై. ఈ అవకాశం మిస్ అవ్వకండి!",
+          "cta": "ఇప్పుడే కొనండి"
+        }
+      },
+      "value": {
+        "en": {
+          "subject": "Save Big: Flat 40% Off at Myntra Right Now",
+          "body": "Your wallet will thank you. Get a flat 40% off on thousands of styles at Myntra — from casual wear to ethnic, streetwear to formals. That shirt you've been eyeing? Now ₹480 instead of ₹799. Apply code STYLE40 at checkout on orders above ₹799. Smart shoppers don't pay full price.",
+          "cta": "Unlock 40% Savings"
+        },
+        "hi": {
+          "subject": "बड़ी बचत: Myntra पर सीधे 40% की छूट",
+          "body": "आपकी जेब को राहत मिलेगी। Myntra पर हजारों स्टाइल्स पर सीधे 40% की छूट — कैजुअल से एथनिक, स्ट्रीटवियर से फॉर्मल्स तक। वो शर्ट जो आप देख रहे थे? अब ₹799 की जगह ₹480 में। कोड STYLE40 लगाइए। समझदार खरीदार पूरी कीमत नहीं देते।",
+          "cta": "40% बचत पाएं"
+        },
+        "te": {
+          "subject": "పెద్ద ఆదా: Myntra లో ఫ్లాట్ 40% ఆఫ్",
+          "body": "మీ జేబుకు ఊరట. Myntra లో వేలాది స్టైల్స్ పై ఫ్లాట్ 40% తగ్గింపు — క్యాజువల్ నుండి ఎథ్నిక్, స్ట్రీట్‌వేర్ నుండి ఫార్మల్స్ వరకు. మీరు చూస్తున్న షర్ట్? ఇప్పుడు ₹799 బదులు ₹480. STYLE40 కోడ్ వాడండి. తెలివైన షాపర్లు ఫుల్ ప్రైస్ చెల్లించరు.",
+          "cta": "40% ఆదా పొందండి"
+        }
+      },
+      "social_proof": {
+        "en": {
+          "subject": "Join 12,000+ Shoppers: 40% Off Myntra Today",
+          "body": "You're not the only one upgrading your wardrobe. Over 12,000 shoppers have already grabbed 40% off at Myntra today. The most popular picks? Oversized tees, ethnic kurtas, and white sneakers. Apply code STYLE40 on orders above ₹799 and see what everyone's raving about.",
+          "cta": "See What's Trending"
+        },
+        "hi": {
+          "subject": "12,000+ लोगों की पसंद: Myntra पर 40% छूट",
+          "body": "सिर्फ आप ही नहीं, आज 12,000 से ज्यादा लोगों ने Myntra पर 40% छूट का फायदा उठाया है। सबसे लोकप्रिय? ओवरसाइज्ड टीज़, एथनिक कुर्ते और व्हाइट स्नीकर्स। कोड STYLE40 लगाइए ₹799 से ऊपर के ऑर्डर पर। देखिए सबको क्या पसंद आ रहा है।",
+          "cta": "ट्रेंडिंग देखें"
+        },
+        "te": {
+          "subject": "12,000+ మంది ఎంపిక: Myntra 40% తగ్గింపు",
+          "body": "మీరు ఒంటరి కాదు. ఈ రోజు 12,000 మందికి పైగా షాపర్లు Myntra లో 40% తగ్గింపు తీసుకున్నారు. అత్యంత ఆదరణ పొందినవి? ఓవర్‌సైజ్డ్ టీలు, ఎథ్నిక్ కుర్తాలు, వైట్ స్నీకర్లు. STYLE40 కోడ్ వాడండి ₹799 పైన. అందరూ ఏం కొంటున్నారో చూడండి.",
+          "cta": "ట్రెండింగ్ చూడండి"
+        }
+      }
+    },
+    "whatsapp": {
+      "urgency": {
+        "en": "⏰ Last 4 hrs! Myntra 40% OFF everything. Code: STYLE40 (min ₹799). Your fav styles vanishing fast — grab now! 🛍️",
+        "hi": "⏰ बस 4 घंटे! Myntra पर 40% OFF। कोड: STYLE40 (₹799+)। स्टाइल तेजी से खत्म हो रहे — अभी लपक लो! 🛍️",
+        "te": "⏰ 4 గంటలే! Myntra 40% OFF. కోడ్: STYLE40 (₹799+). స్టైల్స్ వేగంగా అమ్ముడవుతున్నాయి — ఇప్పుడే కొనండి! 🛍️"
+      },
+      "value": {
+        "en": "💰 Flat 40% OFF on Myntra! That ₹1,299 outfit? Now just ₹779. Code: STYLE40, min order ₹799. Smart saving starts here 🎯",
+        "hi": "💰 Myntra पर सीधे 40% OFF! ₹1,299 का आउटफिट अब ₹779 में। कोड: STYLE40, मिन ₹799। बचत यहीं शुरू होती है 🎯",
+        "te": "💰 Myntra లో ఫ్లాట్ 40% OFF! ₹1,299 ఔట్‌ఫిట్ ఇప్పుడు ₹779. కోడ్: STYLE40, మిన్ ₹799. ఆదా ఇక్కడ మొదలు 🎯"
+      },
+      "social_proof": {
+        "en": "🔥 12K+ people shopped Myntra today with 40% OFF! Trending: oversized tees & sneakers. Code: STYLE40, min ₹799. Join them! 👟",
+        "hi": "🔥 आज 12K+ लोगों ने Myntra से 40% OFF पर शॉपिंग की! ट्रेंडिंग: ओवरसाइज्ड टीज़ और स्नीकर्स। कोड: STYLE40। शामिल हो जाओ! 👟",
+        "te": "🔥 ఈరోజు 12K+ మంది Myntra లో 40% OFF తో షాపింగ్ చేశారు! ట్రెండింగ్: టీలు & స్నీకర్లు. కోడ్: STYLE40. మీరూ చేరండి! 👟"
+      }
+    },
+    "push_notification": {
+      "urgency": {
+        "en": {
+          "title": "⏰ 4 Hours Left — Myntra 40% Off Ends!",
+          "body": "Top styles selling out fast. Use STYLE40 before midnight — this deal won't come back!"
+        },
+        "hi": {
+          "title": "⏰ 4 घंटे बाकी — Myntra 40% छूट खत्म!",
+          "body": "टॉप स्टाइल्स तेज़ी से बिक रहे हैं। STYLE40 लगाइए — यह डील वापस नहीं आएगी।"
+        },
+        "te": {
+          "title": "⏰ 4 గంటలు మాత్రమే — Myntra 40% ఆఫ్!",
+          "body": "టాప్ స్టైల్స్ వేగంగా అమ్ముడవుతున్నాయి. STYLE40 వాడండి — ఈ డీల్ తిరిగి రాదు."
+        }
+      },
+      "value": {
+        "en": {
+          "title": "💰 Save 40% on Myntra — Flat Discount!",
+          "body": "Lowest prices this month on thousands of styles. Code STYLE40, orders ₹799+. Upgrade now."
+        },
+        "hi": {
+          "title": "💰 Myntra पर 40% बचाएं — फ्लैट छूट!",
+          "body": "इस महीने सबसे कम कीमत। कोड STYLE40, ₹799+ ऑर्डर पर। वॉर्डरोब अपग्रेड करो।"
+        },
+        "te": {
+          "title": "💰 Myntra లో 40% ఆదా — ఫ్లాట్ డిస్కౌంట్!",
+          "body": "ఈ నెల అత్యల్ప ధరలు. STYLE40 కోడ్, ₹799+ ఆర్డర్లపై. వార్డ్‌రోబ్ అప్‌గ్రేడ్ చేసుకోండి."
+        }
+      },
+      "social_proof": {
+        "en": {
+          "title": "🔥 12,000+ Shoppers Can't Be Wrong!",
+          "body": "Myntra 40% off is the hottest deal today. Tees and sneakers flying. Use STYLE40 — join the rush!"
+        },
+        "hi": {
+          "title": "🔥 12,000+ शॉपर्स गलत नहीं हो सकते!",
+          "body": "Myntra 40% छूट आज की हॉट डील। टीज़ और स्नीकर्स उड़ रहे हैं। STYLE40 लगाइए!"
+        },
+        "te": {
+          "title": "🔥 12,000+ షాపర్లు తప్పు చెప్పరు!",
+          "body": "Myntra 40% ఆఫ్ ఈరోజు హాటెస్ట్ డీల్. టీలు & స్నీకర్లు ఎగిరిపోతున్నాయి. STYLE40 వాడండి!"
+        }
+      }
+    },
+    "glance_lockscreen": {
+      "urgency": {
+        "en": "Myntra 40% OFF ends in 4 hours. Code STYLE40 on orders above Rs.799. Top styles selling out — open now before it's too late.",
+        "hi": "Myntra 40% OFF बस 4 घंटे में खत्म। कोड STYLE40, Rs.799 से ऊपर। टॉप स्टाइल बिक रहे हैं — देर मत करो।",
+        "te": "Myntra 40% OFF 4 గంటల్లో ముగుస్తుంది. కోడ్ STYLE40, Rs.799 పైన. టాప్ స్టైల్స్ అమ్ముడవుతున్నాయి — ఇప్పుడే చూడండి."
+      },
+      "value": {
+        "en": "Flat 40% OFF at Myntra. A Rs.1,299 outfit now costs Rs.779. Apply code STYLE40 on orders Rs.799 and above. Best price this week.",
+        "hi": "Myntra पर सीधे 40% OFF। Rs.1,299 का आउटफिट अब Rs.779 में। कोड STYLE40, Rs.799+ ऑर्डर पर। इस हफ्ते की बेस्ट कीमत।",
+        "te": "Myntra లో ఫ్లాట్ 40% OFF. Rs.1,299 ఔట్‌ఫిట్ ఇప్పుడు Rs.779. STYLE40 కోడ్, Rs.799+ ఆర్డర్లపై. ఈ వారం బెస్ట్ ప్రైస్."
+      },
+      "social_proof": {
+        "en": "12,000 shoppers grabbed Myntra 40% OFF today. Trending picks: casual tees, sneakers, kurtas. Code STYLE40, min Rs.799 order.",
+        "hi": "आज 12,000 लोगों ने Myntra पर 40% OFF लिया। ट्रेंडिंग: कैजुअल टीज़, स्नीकर्स, कुर्ते। कोड STYLE40, मिन Rs.799।",
+        "te": "ఈరోజు 12,000 మంది Myntra 40% OFF తీసుకున్నారు. ట్రెండింగ్: టీలు, స్నీకర్లు, కుర్తాలు. STYLE40 కోడ్, మిన్ Rs.799."
+      }
+    },
+    "payu_checkout_banner": {
+      "urgency": {
+        "en": "Myntra 40% OFF — Ends Tonight!",
+        "hi": "Myntra 40% OFF — आज रात खत्म!",
+        "te": "Myntra 40% OFF — ఈ రాత్రి ముగుస్తుంది!"
+      },
+      "value": {
+        "en": "Apply STYLE40 — Save 40% at Myntra",
+        "hi": "STYLE40 लगाएं — Myntra पर 40% बचाएं",
+        "te": "STYLE40 వాడండి — Myntra 40% ఆదా"
+      },
+      "social_proof": {
+        "en": "12K+ chose Myntra 40% OFF today",
+        "hi": "12K+ ने आज Myntra 40% OFF चुना",
+        "te": "12K+ మంది Myntra 40% OFF ఎంచుకున్నారు"
+      }
+    },
+    "instagram": {
+      "urgency": {
+        "en": {
+          "caption": "The countdown is ON. Myntra just dropped 40% off on EVERYTHING — only 4 hours left! 🕐\n\nFrom streetwear to ethnic, casual to party — your next fit is waiting at almost half price. Don't scroll past and regret it tomorrow.\n\nCode: STYLE40 | Min order: ₹799\nLink in bio 👆",
+          "hashtags": "#MyntraSale #40PercentOff #FashionDeal #LastChance #StyleAlert #ShopNow #Myntra #OOTD #FashionFinds #DealOfTheDay #LimitedTime #IndianFashion"
+        },
+        "hi": {
+          "caption": "काउंटडाउन शुरू! Myntra पर सब कुछ 40% OFF और बस 4 घंटे बाकी हैं! 🕐\n\nस्ट्रीटवियर से एथनिक तक — आपका अगला लुक आधी कीमत पर तैयार है। कल पछताने से अच्छा आज शॉप करो।\n\nकोड: STYLE40 | मिन ₹799\nलिंक बायो में 👆",
+          "hashtags": "#MyntraSale #40PercentOff #FashionDeal #आखिरीमौका #StyleAlert #ShopNow #Myntra #OOTD #FashionFinds #DealOfTheDay"
+        },
+        "te": {
+          "caption": "కౌంట్‌డౌన్ మొదలైంది! Myntra లో అంతా 40% OFF, కేవలం 4 గంటలు మాత్రమే! 🕐\n\nస్ట్రీట్‌వేర్ నుండి ఎథ్నిక్ వరకు — మీ తదుపరి లుక్ సగం ధరలో. రేపు బాధపడేకంటే ఈరోజే షాప్ చేయండి.\n\nకోడ్: STYLE40 | మిన్ ₹799\nబయోలో లింక్ 👆",
+          "hashtags": "#MyntraSale #40PercentOff #FashionDeal #ఆఖరిఅవకాశం #StyleAlert #ShopNow #Myntra #OOTD #FashionFinds #DealOfTheDay"
+        }
+      },
+      "value": {
+        "en": {
+          "caption": "Math that makes your wallet happy 🧮\n\n₹1,299 outfit → ₹779 with code STYLE40\n₹2,499 jacket → ₹1,499\n₹999 sneakers → ₹599\n\nFlat 40% OFF everything on Myntra right now. Whether you're refreshing basics or going all out — this is the price to beat.\n\nMin order ₹799 | Code: STYLE40\nLink in bio 👆",
+          "hashtags": "#MyntraSale #FlatDiscount #FashionSavings #Myntra #StyleOnBudget #SmartShopping #WardrobeRefresh #OOTD #IndianFashion #DealAlert"
+        },
+        "hi": {
+          "caption": "गणित जो जेब खुश करे 🧮\n\n₹1,299 का आउटफिट → ₹779 कोड STYLE40 से\n₹2,499 की जैकेट → ₹1,499\n₹999 के स्नीकर्स → ₹599\n\nMyntra पर सब कुछ 40% OFF। बेसिक्स हों या पार्टी वियर — इससे सस्ता नहीं मिलेगा।\n\nमिन ₹799 | कोड: STYLE40\nलिंक बायो में 👆",
+          "hashtags": "#MyntraSale #FlatDiscount #बचत #Myntra #StyleOnBudget #SmartShopping #WardrobeRefresh #OOTD #IndianFashion #DealAlert"
+        },
+        "te": {
+          "caption": "మీ జేబును సంతోషపెట్టే లెక్క 🧮\n\n₹1,299 ఔట్‌ఫిట్ → ₹779 STYLE40 కోడ్ తో\n₹2,499 జాకెట్ → ₹1,499\n₹999 స్నీకర్లు → ₹599\n\nMyntra లో అంతా 40% OFF. బేసిక్స్ అయినా పార్టీ వేర్ అయినా — ఇంతకంటే తక్కువ ధర ఉండదు.\n\nమిన్ ₹799 | కోడ్: STYLE40\nబయోలో లింక్ 👆",
+          "hashtags": "#MyntraSale #FlatDiscount #ఆదా #Myntra #StyleOnBudget #SmartShopping #WardrobeRefresh #OOTD #IndianFashion #DealAlert"
+        }
+      },
+      "social_proof": {
+        "en": {
+          "caption": "Not just us — 12,000+ shoppers already grabbed Myntra's 40% OFF today 🔥\n\nHere's what's trending:\n→ Oversized graphic tees\n→ White sneakers\n→ Ethnic kurta sets\n→ Denim jackets\n\nThe crowd knows a good deal when they see one. Code STYLE40, min ₹799.\nLink in bio 👆",
+          "hashtags": "#MyntraSale #TrendingNow #FashionCommunity #Myntra #ShopTheTrend #StyleInspo #12KShoppers #OOTD #IndianFashion #DealOfTheDay"
+        },
+        "hi": {
+          "caption": "सिर्फ हम नहीं — आज 12,000+ लोगों ने Myntra का 40% OFF लपक लिया 🔥\n\nक्या है ट्रेंडिंग:\n→ ओवरसाइज्ड ग्राफिक टीज़\n→ व्हाइट स्नीकर्स\n→ एथनिक कुर्ता सेट्स\n→ डेनिम जैकेट्स\n\nभीड़ को अच्छी डील पहचानना आता है। कोड STYLE40, मिन ₹799।\nलिंक बायो में 👆",
+          "hashtags": "#MyntraSale #TrendingNow #FashionCommunity #Myntra #ShopTheTrend #StyleInspo #OOTD #IndianFashion #DealOfTheDay #ट्रेंडिंग"
+        },
+        "te": {
+          "caption": "మేము మాత్రమే కాదు — ఈరోజు 12,000+ మంది Myntra 40% OFF తీసుకున్నారు 🔥\n\nట్రెండింగ్:\n→ ఓవర్‌సైజ్డ్ గ్రాఫిక్ టీలు\n→ వైట్ స్నీకర్లు\n→ ఎథ్నిక్ కుర్తా సెట్లు\n→ డెనిమ్ జాకెట్లు\n\nజనాలకు మంచి డీల్ ఏదో తెలుసు. STYLE40 కోడ్, మిన్ ₹799.\nబయోలో లింక్ 👆",
+          "hashtags": "#MyntraSale #TrendingNow #FashionCommunity #Myntra #ShopTheTrend #StyleInspo #OOTD #IndianFashion #DealOfTheDay #ట్రెండింగ్"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,200 @@
+{
+  "merchant_id": "makemytrip_001",
+  "merchant_name": "MakeMyTrip",
+  "category": "travel",
+  "generated_at": "2026-02-27T00:00:00Z",
+  "copy": {
+    "email": {
+      "urgency": {
+        "en": {
+          "subject": "₹2,400 Off Flights — MakeMyTrip Deal Ending Soon",
+          "body": "Summer travel plans? Lock them in now. MakeMyTrip is offering a flat ₹2,400 off on domestic flights, but this deal expires in days. Whether it's Goa, Kerala, or a quick Delhi-Mumbai hop, your tickets just got significantly cheaper. Use code MMTGO on bookings above ₹8,000. One use per customer — don't wait for prices to climb back up.",
+          "cta": "Book Your Flight"
+        },
+        "hi": {
+          "subject": "₹2,400 की छूट — MakeMyTrip डील जल्द खत्म",
+          "body": "गर्मियों की ट्रैवल प्लानिंग? अभी पक्का करो। MakeMyTrip पर डोमेस्टिक फ्लाइट्स पर ₹2,400 की छूट, लेकिन डील कुछ दिनों में खत्म। गोवा हो, केरला हो या दिल्ली-मुंबई — टिकट सस्ते हो गए हैं। कोड MMTGO, ₹8,000+ बुकिंग पर। एक बार इस्तेमाल। कीमतें बढ़ने का इंतज़ार मत करो।",
+          "cta": "फ्लाइट बुक करें"
+        },
+        "te": {
+          "subject": "₹2,400 తగ్గింపు — MakeMyTrip డీల్ త్వరలో ముగుస్తుంది",
+          "body": "వేసవి ట్రావెల్ ప్లాన్స్? ఇప్పుడే ఖాయం చేసుకోండి. MakeMyTrip డొమెస్టిక్ ఫ్లైట్లపై ₹2,400 ఆఫ్, కానీ డీల్ కొన్ని రోజుల్లో ముగుస్తుంది. గోవా, కేరళ లేదా ఢిల్లీ-ముంబై — టిక్కెట్లు చౌకగా. MMTGO కోడ్, ₹8,000+ బుకింగ్. ధరలు పెరగడానికి ఎదురుచూడకండి.",
+          "cta": "ఫ్లైట్ బుక్ చేయండి"
+        }
+      },
+      "value": {
+        "en": {
+          "subject": "Save ₹2,400 on Flights with MakeMyTrip Today",
+          "body": "That flight to Goa you've been checking? It just got ₹2,400 cheaper. MakeMyTrip is offering a flat ₹2,400 off on all domestic flights above ₹8,000. Code MMTGO at checkout. One trip, one code, massive savings. This is the best flight deal this month — your vacation budget just freed up cash for experiences.",
+          "cta": "Grab ₹2,400 Off"
+        },
+        "hi": {
+          "subject": "MakeMyTrip पर फ्लाइट्स पर ₹2,400 बचाएं",
+          "body": "गोवा की वो फ्लाइट जो आप देख रहे थे? अब ₹2,400 सस्ती हो गई। MakeMyTrip पर ₹8,000+ की सभी डोमेस्टिक फ्लाइट्स पर फ्लैट ₹2,400 छूट। कोड MMTGO। एक ट्रिप, एक कोड, बड़ी बचत। इस महीने की बेस्ट फ्लाइट डील — वेकेशन बजट में और पैसे बचे।",
+          "cta": "₹2,400 की छूट पाएं"
+        },
+        "te": {
+          "subject": "MakeMyTrip లో ₹2,400 ఆదా చేయండి",
+          "body": "గోవా ఫ్లైట్ చూస్తున్నారా? ఇప్పుడు ₹2,400 తక్కువ. MakeMyTrip ₹8,000+ డొమెస్టిక్ ఫ్లైట్లపై ₹2,400 ఆఫ్. MMTGO కోడ్. ఒక ట్రిప్, ఒక కోడ్, పెద్ద ఆదా. ఈ నెల బెస్ట్ ఫ్లైట్ డీల్ — వెకేషన్ బడ్జెట్ లో డబ్బు మిగులుతుంది.",
+          "cta": "₹2,400 ఆదా పొందండి"
+        }
+      },
+      "social_proof": {
+        "en": {
+          "subject": "8,000+ Travelers Saved ₹2,400 on MakeMyTrip",
+          "body": "The travel community is buzzing. Over 8,000 travelers have already used code MMTGO to save ₹2,400 on domestic flights this week. Top routes: Delhi-Goa, Mumbai-Bangalore, Hyderabad-Chennai. Bookings above ₹8,000 qualify. The summer rush is real — and smart travelers are locking in prices now.",
+          "cta": "Join Smart Travelers"
+        },
+        "hi": {
+          "subject": "8,000+ यात्रियों ने MakeMyTrip पर ₹2,400 बचाए",
+          "body": "ट्रैवल कम्युनिटी में हलचल है। 8,000+ यात्रियों ने इस हफ्ते कोड MMTGO से डोमेस्टिक फ्लाइट्स पर ₹2,400 बचाए। टॉप रूट्स: दिल्ली-गोवा, मुंबई-बेंगलुरु। ₹8,000+ बुकिंग पर। समझदार यात्री अभी से कीमतें लॉक कर रहे हैं।",
+          "cta": "स्मार्ट यात्री बनें"
+        },
+        "te": {
+          "subject": "8,000+ ట్రావెలర్లు MakeMyTrip లో ₹2,400 ఆదా చేశారు",
+          "body": "ట్రావెల్ కమ్యూనిటీలో హడావిడి. 8,000+ ట్రావెలర్లు MMTGO కోడ్ తో డొమెస్టిక్ ఫ్లైట్లపై ₹2,400 ఆదా చేశారు. టాప్ రూట్లు: ఢిల్లీ-గోవా, ముంబై-బెంగళూరు. ₹8,000+ బుకింగ్. తెలివైన ట్రావెలర్లు ధరలు లాక్ చేస్తున్నారు.",
+          "cta": "స్మార్ట్ ట్రావెలర్ అవ్వండి"
+        }
+      }
+    },
+    "whatsapp": {
+      "urgency": {
+        "en": "✈️ Hurry! ₹2,400 off domestic flights on MakeMyTrip. Code: MMTGO (min ₹8K). Deal ending soon — book before prices go up! 🏖️",
+        "hi": "✈️ जल्दी करो! MakeMyTrip पर फ्लाइट्स ₹2,400 सस्ती। कोड: MMTGO (₹8K+)। डील खत्म होने वाली है — अभी बुक करो! 🏖️",
+        "te": "✈️ త్వరగా! MakeMyTrip ఫ్లైట్లపై ₹2,400 ఆఫ్. కోడ్: MMTGO (₹8K+). డీల్ ముగుస్తోంది — ఇప్పుడే బుక్ చేయండి! 🏖️"
+      },
+      "value": {
+        "en": "💰 ₹2,400 OFF flights! MakeMyTrip code MMTGO on bookings ₹8,000+. That Goa trip? Now way cheaper. Smart travelers save big ✈️",
+        "hi": "💰 फ्लाइट्स पर ₹2,400 OFF! MakeMyTrip कोड MMTGO, ₹8,000+ बुकिंग। गोवा ट्रिप? अब बहुत सस्ती। समझदारी से बचाओ ✈️",
+        "te": "💰 ఫ్లైట్లపై ₹2,400 OFF! MakeMyTrip కోడ్ MMTGO, ₹8,000+ బుకింగ్. గోవా ట్రిప్? ఇప్పుడు చాలా చౌక. తెలివిగా ఆదా ✈️"
+      },
+      "social_proof": {
+        "en": "🔥 8K+ travelers saved ₹2,400 on MakeMyTrip this week! Top routes: Delhi-Goa, Mumbai-BLR. Code: MMTGO, min ₹8K. Your turn! ✈️",
+        "hi": "🔥 इस हफ्ते 8K+ यात्रियों ने MakeMyTrip पर ₹2,400 बचाए! टॉप: दिल्ली-गोवा। कोड: MMTGO, ₹8K+। अब तुम्हारी बारी! ✈️",
+        "te": "🔥 ఈ వారం 8K+ ట్రావెలర్లు MakeMyTrip లో ₹2,400 ఆదా! టాప్: ఢిల్లీ-గోవా. కోడ్: MMTGO, ₹8K+. ఇప్పుడు మీ వంతు! ✈️"
+      }
+    },
+    "push_notification": {
+      "urgency": {
+        "en": {
+          "title": "✈️ ₹2,400 Off Flights — Ending Soon!",
+          "body": "MakeMyTrip deal expiring. Book domestic flights now with MMTGO. Min ₹8,000."
+        },
+        "hi": {
+          "title": "✈️ फ्लाइट्स ₹2,400 सस्ती — जल्द खत्म!",
+          "body": "MakeMyTrip डील खत्म हो रही है। MMTGO से अभी बुक करो। मिन ₹8,000।"
+        },
+        "te": {
+          "title": "✈️ ఫ్లైట్లు ₹2,400 తక్కువ — త్వరలో ముగుస్తుంది!",
+          "body": "MakeMyTrip డీల్ ముగుస్తోంది. MMTGO తో ఇప్పుడే బుక్ చేయండి. మిన్ ₹8,000."
+        }
+      },
+      "value": {
+        "en": {
+          "title": "💰 Save ₹2,400 on Your Next Flight",
+          "body": "Flat ₹2,400 off domestic flights on MakeMyTrip. Code MMTGO, min ₹8K booking."
+        },
+        "hi": {
+          "title": "💰 अगली फ्लाइट पर ₹2,400 बचाएं",
+          "body": "MakeMyTrip डोमेस्टिक फ्लाइट्स पर ₹2,400 छूट। कोड MMTGO, ₹8K+ बुकिंग।"
+        },
+        "te": {
+          "title": "💰 తదుపరి ఫ్లైట్‌పై ₹2,400 ఆదా",
+          "body": "MakeMyTrip డొమెస్టిక్ ఫ్లైట్లపై ₹2,400 ఆఫ్. MMTGO కోడ్, ₹8K+ బుకింగ్."
+        }
+      },
+      "social_proof": {
+        "en": {
+          "title": "🔥 8,000+ Travelers Booked This Week!",
+          "body": "Everyone's flying for less with MakeMyTrip ₹2,400 off. Code MMTGO. Book yours!"
+        },
+        "hi": {
+          "title": "🔥 इस हफ्ते 8,000+ यात्रियों ने बुक किया!",
+          "body": "सब MakeMyTrip ₹2,400 छूट से सस्ता उड़ रहे हैं। कोड MMTGO। अब बुक करो!"
+        },
+        "te": {
+          "title": "🔥 ఈ వారం 8,000+ ట్రావెలర్లు బుక్ చేశారు!",
+          "body": "అందరూ MakeMyTrip ₹2,400 ఆఫ్ తో తక్కువకు ఎగురుతున్నారు. MMTGO కోడ్. బుక్ చేయండి!"
+        }
+      }
+    },
+    "glance_lockscreen": {
+      "urgency": {
+        "en": "MakeMyTrip Rs.2,400 off domestic flights ending soon. Code MMTGO on bookings above Rs.8,000. Book now before prices climb back.",
+        "hi": "MakeMyTrip फ्लाइट्स पर Rs.2,400 छूट जल्द खत्म। कोड MMTGO, Rs.8,000+ बुकिंग। कीमतें बढ़ने से पहले बुक करो।",
+        "te": "MakeMyTrip ఫ్లైట్లపై Rs.2,400 ఆఫ్ త్వరలో ముగుస్తుంది. MMTGO కోడ్, Rs.8,000+ బుకింగ్. ధరలు పెరగకముందే బుక్ చేయండి."
+      },
+      "value": {
+        "en": "Save Rs.2,400 on domestic flights with MakeMyTrip. Code MMTGO on bookings Rs.8,000 and above. Best flight deal this month.",
+        "hi": "MakeMyTrip पर फ्लाइट्स Rs.2,400 सस्ती। कोड MMTGO, Rs.8,000+ बुकिंग। इस महीने की बेस्ट फ्लाइट डील।",
+        "te": "MakeMyTrip ఫ్లైట్లపై Rs.2,400 ఆదా. MMTGO కోడ్, Rs.8,000+ బుకింగ్. ఈ నెల బెస్ట్ ఫ్లైట్ డీల్."
+      },
+      "social_proof": {
+        "en": "8,000 travelers saved Rs.2,400 on MakeMyTrip flights this week. Top routes: Delhi-Goa, Mumbai-BLR. Code MMTGO, min Rs.8,000.",
+        "hi": "इस हफ्ते 8,000 यात्रियों ने MakeMyTrip पर Rs.2,400 बचाए। टॉप: दिल्ली-गोवा। कोड MMTGO, मिन Rs.8,000।",
+        "te": "ఈ వారం 8,000 ట్రావెలర్లు MakeMyTrip లో Rs.2,400 ఆదా. టాప్: ఢిల్లీ-గోవా. MMTGO కోడ్, మిన్ Rs.8,000."
+      }
+    },
+    "payu_checkout_banner": {
+      "urgency": {
+        "en": "₹2,400 Off Flights — Ending Soon!",
+        "hi": "फ्लाइट्स ₹2,400 सस्ती — जल्द खत्म!",
+        "te": "ఫ్లైట్లు ₹2,400 OFF — త్వరలో ముగుస్తుంది"
+      },
+      "value": {
+        "en": "Use MMTGO — Save ₹2,400 on Flights",
+        "hi": "MMTGO लगाएं — ₹2,400 बचाएं",
+        "te": "MMTGO వాడండి — ₹2,400 ఆదా చేయండి"
+      },
+      "social_proof": {
+        "en": "8K+ saved ₹2,400 with MakeMyTrip",
+        "hi": "8K+ ने MakeMyTrip से ₹2,400 बचाए",
+        "te": "8K+ మంది MakeMyTrip తో ₹2,400 ఆదా"
+      }
+    },
+    "instagram": {
+      "urgency": {
+        "en": {
+          "caption": "Pack your bags — this deal won't last! ✈️\n\nMakeMyTrip just dropped ₹2,400 off ALL domestic flights. Goa, Kerala, Rajasthan — wherever you're dreaming of, it's ₹2,400 closer now.\n\nCode: MMTGO | Min booking: ₹8,000\nOne use per person. Hurry!\nLink in bio 👆",
+          "hashtags": "#MakeMyTrip #FlightDeal #TravelIndia #2400Off #BookNow #TravelDeals #DomesticFlights #Goa #Kerala #Wanderlust #TravelSmart #DealAlert"
+        },
+        "hi": {
+          "caption": "बैग पैक करो — यह डील ज्यादा देर नहीं रहेगी! ✈️\n\nMakeMyTrip पर सभी डोमेस्टिक फ्लाइट्स ₹2,400 सस्ती। गोवा, केरला, राजस्थान — जहां जाना है, अब ₹2,400 करीब है।\n\nकोड: MMTGO | मिन बुकिंग: ₹8,000\nजल्दी करो!\nलिंक बायो में 👆",
+          "hashtags": "#MakeMyTrip #FlightDeal #TravelIndia #2400Off #BookNow #TravelDeals #DomesticFlights #Goa #Kerala #Wanderlust #ट्रैवल"
+        },
+        "te": {
+          "caption": "బ్యాగ్‌లు ప్యాక్ చేయండి — ఈ డీల్ ఎక్కువసేపు ఉండదు! ✈️\n\nMakeMyTrip అన్ని డొమెస్టిక్ ఫ్లైట్లపై ₹2,400 ఆఫ్. గోవా, కేరళ, రాజస్థాన్ — మీ కల గమ్యం ₹2,400 దగ్గరైంది.\n\nకోడ్: MMTGO | మిన్ బుకింగ్: ₹8,000\nత్వరపడండి!\nబయోలో లింక్ 👆",
+          "hashtags": "#MakeMyTrip #FlightDeal #TravelIndia #2400Off #BookNow #TravelDeals #DomesticFlights #Goa #Kerala #Wanderlust #ట్రావెల్"
+        }
+      },
+      "value": {
+        "en": {
+          "caption": "Your next getaway just got ₹2,400 cheaper ✈️\n\nDelhi → Goa: ₹4,500 (was ₹6,900)\nMumbai → BLR: ₹3,100 (was ₹5,500)\nHyd → Delhi: ₹3,800 (was ₹6,200)\n\nFlat ₹2,400 off on MakeMyTrip. Code MMTGO, min ₹8K booking.\nLink in bio 👆",
+          "hashtags": "#MakeMyTrip #FlightSavings #TravelDeals #CheapFlights #DomesticTravel #Goa #Bangalore #Delhi #TravelIndia #SmartTravel"
+        },
+        "hi": {
+          "caption": "अगली छुट्टी ₹2,400 सस्ती हो गई ✈️\n\nदिल्ली → गोवा: ₹4,500 (पहले ₹6,900)\nमुंबई → BLR: ₹3,100 (पहले ₹5,500)\n\nMakeMyTrip पर ₹2,400 फ्लैट छूट। कोड MMTGO, ₹8K+ बुकिंग।\nलिंक बायो में 👆",
+          "hashtags": "#MakeMyTrip #FlightSavings #TravelDeals #CheapFlights #DomesticTravel #Goa #Bangalore #Delhi #TravelIndia #बचत"
+        },
+        "te": {
+          "caption": "తదుపరి ట్రిప్ ₹2,400 చౌకగా మారింది ✈️\n\nఢిల్లీ → గోవా: ₹4,500 (₹6,900 ఉండేది)\nముంబై → BLR: ₹3,100 (₹5,500 ఉండేది)\n\nMakeMyTrip లో ₹2,400 ఫ్లాట్ ఆఫ్. MMTGO కోడ్, ₹8K+ బుకింగ్.\nబయోలో లింక్ 👆",
+          "hashtags": "#MakeMyTrip #FlightSavings #TravelDeals #CheapFlights #DomesticTravel #Goa #Bangalore #Delhi #TravelIndia #ఆదా"
+        }
+      },
+      "social_proof": {
+        "en": {
+          "caption": "8,000+ travelers already booked with ₹2,400 off this week ✈️\n\nMost booked routes:\n→ Delhi ↔ Goa\n→ Mumbai ↔ Bangalore\n→ Hyderabad ↔ Chennai\n\nThe summer rush is real. Code MMTGO, min ₹8K on MakeMyTrip.\nLink in bio 👆",
+          "hashtags": "#MakeMyTrip #TravelCommunity #8KTravelers #FlightDeals #DomesticFlights #Goa #Bangalore #TravelIndia #SmartTravel #DealOfTheDay"
+        },
+        "hi": {
+          "caption": "इस हफ्ते 8,000+ यात्रियों ने ₹2,400 छूट से बुक किया ✈️\n\nसबसे ज्यादा बुक:\n→ दिल्ली ↔ गोवा\n→ मुंबई ↔ बेंगलुरु\n→ हैदराबाद ↔ चेन्नई\n\nसमर रश शुरू। कोड MMTGO, ₹8K+ MakeMyTrip पर।\nलिंक बायो में 👆",
+          "hashtags": "#MakeMyTrip #TravelCommunity #8KTravelers #FlightDeals #DomesticFlights #Goa #Bangalore #TravelIndia #SmartTravel #ट्रैवल"
+        },
+        "te": {
+          "caption": "ఈ వారం 8,000+ ట్రావెలర్లు ₹2,400 ఆఫ్ తో బుక్ చేశారు ✈️\n\nఎక్కువ బుక్ అయిన రూట్లు:\n→ ఢిల్లీ ↔ గోవా\n→ ముంబై ↔ బెంగళూరు\n→ హైదరాబాద్ ↔ చెన్నై\n\nసమ్మర్ రష్ మొదలైంది. MMTGO కోడ్, ₹8K+ MakeMyTrip.\nబయోలో లింక్ 👆",
+          "hashtags": "#MakeMyTrip #TravelCommunity #8KTravelers #FlightDeals #DomesticFlights #Goa #Bangalore #TravelIndia #SmartTravel #ట్రావెల్"
+        }
+      }
+    }
+  }
+}

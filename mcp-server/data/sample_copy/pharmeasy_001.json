@@ -1,0 +1,200 @@
+{
+  "merchant_id": "pharmeasy_001",
+  "merchant_name": "PharmEasy",
+  "category": "health",
+  "generated_at": "2026-02-27T00:00:00Z",
+  "copy": {
+    "email": {
+      "urgency": {
+        "en": {
+          "subject": "Last Chance: 25% Off Medicines on PharmEasy",
+          "body": "Your health essentials are about to get expensive again. PharmEasy's 25% off on medicines and health devices is ending soon. Whether it's your monthly prescriptions or a new BP monitor, this is the best price you'll find. Use code PHARM25 on orders above ₹750. Prescription required for Rx items. Don't delay your health — or your savings.",
+          "cta": "Order Medicines Now"
+        },
+        "hi": {
+          "subject": "आखिरी मौका: PharmEasy दवाइयों पर 25% छूट",
+          "body": "सेहत के सामान फिर महंगे होने वाले हैं। PharmEasy पर दवाइयों और हेल्थ डिवाइस पर 25% छूट जल्द खत्म हो रही है। मासिक दवाइयां हों या BP मॉनिटर, इससे सस्ता नहीं मिलेगा। कोड PHARM25, ₹750+ ऑर्डर पर। Rx दवाइयों के लिए प्रिस्क्रिप्शन ज़रूरी। सेहत में देरी मत करो।",
+          "cta": "अभी ऑर्डर करें"
+        },
+        "te": {
+          "subject": "చివరి అవకాశం: PharmEasy మందులపై 25% ఆఫ్",
+          "body": "ఆరోగ్య అవసరాలు మళ్ళీ ఖరీదు కాబోతున్నాయి. PharmEasy లో మందులు & హెల్త్ డివైజ్‌లపై 25% తగ్గింపు త్వరలో ముగుస్తుంది. నెలవారీ మందులు అయినా BP మానిటర్ అయినా, ఇంతకంటే తక్కువ ధర ఉండదు. PHARM25 కోడ్, ₹750+ ఆర్డర్లపై. Rx మందులకు ప్రిస్క్రిప్షన్ అవసరం. ఆరోగ్యంలో ఆలస్యం చేయకండి.",
+          "cta": "ఇప్పుడే ఆర్డర్ చేయండి"
+        }
+      },
+      "value": {
+        "en": {
+          "subject": "Save 25% on Medicines — PharmEasy Health Sale",
+          "body": "Healthcare doesn't have to break the bank. Get 25% off on medicines and health devices at PharmEasy. Your monthly prescriptions, vitamins, BP monitors, glucometers — all at lower prices. A ₹2,000 medicine order? Now just ₹1,500. Apply code PHARM25 on orders above ₹750. Prescription required for Rx items. Invest in health, save on cost.",
+          "cta": "Save 25% on Health"
+        },
+        "hi": {
+          "subject": "दवाइयों पर 25% बचत — PharmEasy हेल्थ सेल",
+          "body": "सेहत का ध्यान रखना अब सस्ता। PharmEasy पर दवाइयों और हेल्थ डिवाइस पर 25% छूट। मासिक दवाइयां, विटामिन, BP मॉनिटर, ग्लूकोमीटर — सब कम कीमत पर। ₹2,000 का ऑर्डर अब ₹1,500 में। कोड PHARM25, ₹750+ पर। Rx के लिए प्रिस्क्रिप्शन ज़रूरी। सेहत में निवेश, जेब पर बचत।",
+          "cta": "25% बचत पाएं"
+        },
+        "te": {
+          "subject": "మందులపై 25% ఆదా — PharmEasy హెల్త్ సేల్",
+          "body": "ఆరోగ్య సంరక్షణ ఇప్పుడు తక్కువ ఖర్చు. PharmEasy లో మందులు & హెల్త్ డివైజ్‌లపై 25% తగ్గింపు. నెలవారీ మందులు, విటమిన్లు, BP మానిటర్, గ్లూకోమీటర్ — తక్కువ ధరలో. ₹2,000 ఆర్డర్ ఇప్పుడు ₹1,500. PHARM25 కోడ్, ₹750+ పై. Rx కి ప్రిస్క్రిప్షన్ అవసరం. ఆరోగ్యంలో పెట్టుబడి, ఖర్చులో ఆదా.",
+          "cta": "25% ఆదా పొందండి"
+        }
+      },
+      "social_proof": {
+        "en": {
+          "subject": "10,000+ Families Trust PharmEasy 25% Off",
+          "body": "Health-conscious India is shopping smart. Over 10,000 families have already ordered from PharmEasy's 25% off sale today. Most ordered: monthly prescriptions, vitamin supplements, and digital thermometers. Apply code PHARM25 on orders above ₹750. Prescription required for Rx items. Join thousands who are saving on healthcare.",
+          "cta": "Join Smart Families"
+        },
+        "hi": {
+          "subject": "10,000+ परिवारों का भरोसा — PharmEasy 25% छूट",
+          "body": "स्मार्ट भारत सेहत पर बचत कर रहा है। आज 10,000+ परिवारों ने PharmEasy की 25% छूट से ऑर्डर किया। सबसे ज्यादा ऑर्डर: मासिक दवाइयां, विटामिन, डिजिटल थर्मामीटर। कोड PHARM25, ₹750+ पर। Rx के लिए प्रिस्क्रिप्शन ज़रूरी। हज़ारों परिवारों से जुड़ो।",
+          "cta": "स्मार्ट परिवार बनें"
+        },
+        "te": {
+          "subject": "10,000+ కుటుంబాల నమ్మకం — PharmEasy 25%",
+          "body": "ఆరోగ్య స్పృహ ఉన్న భారతం స్మార్ట్‌గా షాపింగ్ చేస్తోంది. ఈరోజు 10,000+ కుటుంబాలు PharmEasy 25% తగ్గింపుతో ఆర్డర్ చేశారు. ఎక్కువగా: నెలవారీ మందులు, విటమిన్లు, థర్మామీటర్. PHARM25 కోడ్, ₹750+ పై. Rx కి ప్రిస్క్రిప్షన్ అవసరం. వేలాది కుటుంబాలతో చేరండి.",
+          "cta": "స్మార్ట్ కుటుంబంలో చేరండి"
+        }
+      }
+    },
+    "whatsapp": {
+      "urgency": {
+        "en": "⏰ PharmEasy 25% OFF medicines ending soon! Code: PHARM25 (min ₹750). Stock up on health essentials before the deal expires! 💊",
+        "hi": "⏰ PharmEasy दवाइयों पर 25% OFF जल्द खत्म! कोड: PHARM25 (मिन ₹750)। सेहत का सामान सस्ते में ले लो! 💊",
+        "te": "⏰ PharmEasy మందులపై 25% OFF త్వరలో ముగుస్తుంది! కోడ్: PHARM25 (మిన్ ₹750). ఆరోగ్య అవసరాలు తక్కువలో తీసుకోండి! 💊"
+      },
+      "value": {
+        "en": "💰 Save 25% on medicines! PharmEasy ₹2K order now ₹1.5K. Code: PHARM25, min ₹750. Health essentials at the best price 🏥",
+        "hi": "💰 दवाइयों पर 25% बचाओ! PharmEasy ₹2K ऑर्डर अब ₹1.5K। कोड: PHARM25, मिन ₹750। सेहत अब बजट में 🏥",
+        "te": "💰 మందులపై 25% ఆదా! PharmEasy ₹2K ఆర్డర్ ఇప్పుడు ₹1.5K. కోడ్: PHARM25, మిన్ ₹750. ఆరోగ్యం బడ్జెట్‌లో 🏥"
+      },
+      "social_proof": {
+        "en": "🔥 10K+ families ordered PharmEasy medicines at 25% OFF today! Prescriptions & vitamins trending. Code: PHARM25, min ₹750. Order now! 💪",
+        "hi": "🔥 10K+ परिवारों ने आज PharmEasy से 25% OFF पर दवाई मंगाई! कोड: PHARM25, मिन ₹750। आप भी मंगाओ! 💪",
+        "te": "🔥 10K+ కుటుంబాలు PharmEasy 25% OFF తో మందులు ఆర్డర్ చేశారు! కోడ్: PHARM25, మిన్ ₹750. మీరూ ఆర్డర్ చేయండి! 💪"
+      }
+    },
+    "push_notification": {
+      "urgency": {
+        "en": {
+          "title": "⏰ Medicine Sale Ending — 25% Off PharmEasy!",
+          "body": "Medicines, vitamins, health devices — all 25% off, closing soon. Code PHARM25, min ₹750. Order now!"
+        },
+        "hi": {
+          "title": "⏰ दवाई सेल खत्म हो रही — PharmEasy 25%!",
+          "body": "दवाइयां, विटामिन, हेल्थ डिवाइस — सब 25% सस्ते। कोड PHARM25, मिन ₹750। अभी ऑर्डर करो!"
+        },
+        "te": {
+          "title": "⏰ మందుల సేల్ ముగుస్తోంది — PharmEasy 25%!",
+          "body": "మందులు, విటమిన్లు, హెల్త్ డివైజ్‌లు — అన్నీ 25% తక్కువ. PHARM25 కోడ్, మిన్ ₹750. ఆర్డర్ చేయండి!"
+        }
+      },
+      "value": {
+        "en": {
+          "title": "💰 Save 25% on Medicines — PharmEasy Sale!",
+          "body": "₹2,000 medicine order now ₹1,500. Code PHARM25, orders ₹750+. Best prices on health essentials."
+        },
+        "hi": {
+          "title": "💰 दवाइयों पर 25% बचाओ — PharmEasy सेल!",
+          "body": "₹2,000 का ऑर्डर अब ₹1,500। कोड PHARM25, ₹750+ ऑर्डर। सेहत अब सस्ती।"
+        },
+        "te": {
+          "title": "💰 మందులపై 25% ఆదా — PharmEasy సేల్!",
+          "body": "₹2,000 ఆర్డర్ ఇప్పుడు ₹1,500. PHARM25 కోడ్, ₹750+ ఆర్డర్లపై. ఆరోగ్యం తక్కువ ధరలో."
+        }
+      },
+      "social_proof": {
+        "en": {
+          "title": "🔥 10,000+ Families Ordered PharmEasy Today!",
+          "body": "Prescriptions and vitamins trending. 25% off with PHARM25, min ₹750. Join health-smart families!"
+        },
+        "hi": {
+          "title": "🔥 10,000+ परिवारों ने PharmEasy से ऑर्डर किया!",
+          "body": "दवाइयां और विटामिन ट्रेंडिंग। PHARM25 से 25% छूट, मिन ₹750। स्मार्ट परिवार बनो!"
+        },
+        "te": {
+          "title": "🔥 10,000+ కుటుంబాలు PharmEasy ఆర్డర్ చేశారు!",
+          "body": "మందులు & విటమిన్లు ట్రెండింగ్. PHARM25 తో 25% ఆఫ్, మిన్ ₹750. స్మార్ట్ కుటుంబాలతో చేరండి!"
+        }
+      }
+    },
+    "glance_lockscreen": {
+      "urgency": {
+        "en": "PharmEasy 25% OFF medicines ends soon. Code PHARM25 on orders above Rs.750. Stock up on prescriptions and health devices now.",
+        "hi": "PharmEasy दवाइयों पर 25% OFF जल्द खत्म। कोड PHARM25, Rs.750+ ऑर्डर। दवाइयां और हेल्थ डिवाइस अभी स्टॉक करो।",
+        "te": "PharmEasy మందులపై 25% OFF త్వరలో ముగుస్తుంది. PHARM25 కోడ్, Rs.750+ ఆర్డర్లపై. మందులు & హెల్త్ డివైజ్‌లు ఇప్పుడే ఆర్డర్ చేయండి."
+      },
+      "value": {
+        "en": "Flat 25% OFF medicines on PharmEasy. A Rs.2,000 order now costs Rs.1,500. Code PHARM25, min order Rs.750. Best health prices this month.",
+        "hi": "PharmEasy पर दवाइयों पर 25% छूट। Rs.2,000 का ऑर्डर अब Rs.1,500। कोड PHARM25, मिन Rs.750। इस महीने बेस्ट कीमत।",
+        "te": "PharmEasy లో మందులపై ఫ్లాట్ 25% OFF. Rs.2,000 ఆర్డర్ ఇప్పుడు Rs.1,500. PHARM25 కోడ్, మిన్ Rs.750. ఈ నెల బెస్ట్ ధరలు."
+      },
+      "social_proof": {
+        "en": "10,000 families ordered PharmEasy medicines at 25% OFF today. Prescriptions and vitamins most ordered. Code PHARM25, min Rs.750.",
+        "hi": "आज 10,000 परिवारों ने PharmEasy से 25% छूट पर दवाई मंगाई। सबसे ज्यादा: दवाइयां और विटामिन। कोड PHARM25, मिन Rs.750।",
+        "te": "ఈరోజు 10,000 కుటుంబాలు PharmEasy 25% OFF తో మందులు ఆర్డర్ చేశారు. ఎక్కువగా: మందులు & విటమిన్లు. PHARM25 కోడ్, మిన్ Rs.750."
+      }
+    },
+    "payu_checkout_banner": {
+      "urgency": {
+        "en": "PharmEasy 25% OFF — Order Today!",
+        "hi": "PharmEasy 25% OFF — आज ही ऑर्डर करो!",
+        "te": "PharmEasy 25% OFF — ఈరోజే ఆర్డర్ చేయండి!"
+      },
+      "value": {
+        "en": "Use PHARM25 — Save 25% on Medicines",
+        "hi": "PHARM25 लगाएं — दवाई 25% सस्ती",
+        "te": "PHARM25 వాడండి — మందులు 25% ఆదా"
+      },
+      "social_proof": {
+        "en": "10K+ families chose PharmEasy today",
+        "hi": "10K+ परिवारों ने PharmEasy चुना",
+        "te": "10K+ కుటుంబాలు PharmEasy ఎంచుకున్నాయి"
+      }
+    },
+    "instagram": {
+      "urgency": {
+        "en": {
+          "caption": "Health waits for no one — neither should savings! ⏰\n\nPharmEasy dropped 25% OFF on medicines & health devices. Prescriptions, vitamins, BP monitors — all cheaper now.\n\nDon't delay what your health needs.\nCode: PHARM25 | Min: ₹750\nLink in bio 👆",
+          "hashtags": "#PharmEasySale #25PercentOff #HealthDeal #LastChance #MedicineDiscount #PharmEasy #HealthFirst #WellnessDeals #HealthSavings #DealOfTheDay"
+        },
+        "hi": {
+          "caption": "सेहत किसी का इंतज़ार नहीं करती — और बचत भी नहीं! ⏰\n\nPharmEasy पर दवाइयों और हेल्थ डिवाइस पर 25% OFF। मासिक दवाइयां, विटामिन, BP मॉनिटर — सब सस्ते में।\n\nसेहत को कल पर मत टालो।\nकोड: PHARM25 | मिन ₹750\nRx दवाइयों के लिए प्रिस्क्रिप्शन ज़रूरी।\nलिंक बायो में 👆",
+          "hashtags": "#PharmEasySale #25PercentOff #HealthDeal #आखिरीमौका #MedicineDiscount #PharmEasy #HealthFirst #WellnessDeals #HealthSavings #सेहत"
+        },
+        "te": {
+          "caption": "ఆరోగ్యం ఎవరి కోసం ఆగదు — ఆదా కూడా! ⏰\n\nPharmEasy లో మందులు & హెల్త్ డివైజ్‌లపై 25% OFF. నెలవారీ మందులు, విటమిన్లు, BP మానిటర్ — అన్నీ తక్కువ ధరలో.\n\nఆరోగ్యాన్ని రేపటికి వాయిదా వేయకండి.\nకోడ్: PHARM25 | మిన్ ₹750\nRx మందులకు ప్రిస్క్రిప్షన్ అవసరం.\nబయోలో లింక్ 👆",
+          "hashtags": "#PharmEasySale #25PercentOff #HealthDeal #ఆఖరిఅవకాశం #MedicineDiscount #PharmEasy #HealthFirst #WellnessDeals #HealthSavings #ఆరోగ్యం"
+        }
+      },
+      "value": {
+        "en": {
+          "caption": "Health savings that add up 💊\n\n₹2,000 medicines → ₹1,500 with PHARM25\n₹3,000 BP monitor → ₹2,250\n₹1,200 vitamins → ₹900\n\n25% OFF medicines & health devices on PharmEasy.\n\nMin ₹750 | Rx needs prescription\nCode: PHARM25\nLink in bio 👆",
+          "hashtags": "#PharmEasySale #HealthSavings #MedicineDiscount #PharmEasy #SmartHealth #AffordableHealth #WellnessOnBudget #HealthFirst #DealAlert #HealthTips"
+        },
+        "hi": {
+          "caption": "सेहत की बचत जो सच में काम आए 💊\n\n₹2,000 मासिक दवाइयां → ₹1,500 कोड PHARM25 से\n₹3,000 BP मॉनिटर → ₹2,250\n₹1,200 विटामिन → ₹900\n\nPharmEasy पर दवाइयों और हेल्थ डिवाइस पर 25% OFF। सेहत पर पैसों की तंगी न हो।\n\nमिन ₹750 | Rx के लिए प्रिस्क्रिप्शन ज़रूरी\nकोड: PHARM25\nलिंक बायो में 👆",
+          "hashtags": "#PharmEasySale #HealthSavings #MedicineDiscount #PharmEasy #SmartHealth #AffordableHealth #WellnessOnBudget #HealthFirst #DealAlert #बचत"
+        },
+        "te": {
+          "caption": "నిజంగా పనికొచ్చే ఆరోగ్య ఆదా 💊\n\n₹2,000 నెలవారీ మందులు → ₹1,500 PHARM25 కోడ్ తో\n₹3,000 BP మానిటర్ → ₹2,250\n₹1,200 విటమిన్లు → ₹900\n\nPharmEasy లో మందులు & హెల్త్ డివైజ్‌లపై 25% OFF. ఆరోగ్యానికి ఎక్కువ ఖర్చు చేయాల్సిన అవసరం లేదు.\n\nమిన్ ₹750 | Rx కి ప్రిస్క్రిప్షన్ అవసరం\nకోడ్: PHARM25\nబయోలో లింక్ 👆",
+          "hashtags": "#PharmEasySale #HealthSavings #MedicineDiscount #PharmEasy #SmartHealth #AffordableHealth #WellnessOnBudget #HealthFirst #DealAlert #ఆదా"
+        }
+      },
+      "social_proof": {
+        "en": {
+          "caption": "10,000+ families are saving on health — are you? 🏥\n\nPharmEasy's 25% OFF sale is India's biggest health deal today. Here's what families are ordering:\n→ Monthly prescriptions\n→ Vitamin supplements\n→ Digital thermometers\n→ BP monitors\n\nHealthy families save smart. Code PHARM25, min ₹750.\nLink in bio 👆",
+          "hashtags": "#PharmEasySale #HealthCommunity #FamilyHealth #PharmEasy #WellnessIndia #MedicineSale #10KFamilies #HealthFirst #DealOfTheDay #HealthyLiving"
+        },
+        "hi": {
+          "caption": "10,000+ परिवार सेहत पर बचत कर रहे — आप? 🏥\n\nPharmEasy की 25% OFF सेल आज भारत की सबसे बड़ी हेल्थ डील। परिवार क्या मंगा रहे हैं:\n→ मासिक दवाइयां\n→ विटामिन सप्लीमेंट\n→ डिजिटल थर्मामीटर\n→ BP मॉनिटर\n\nस्मार्ट परिवार स्मार्ट बचत करते हैं। कोड PHARM25, मिन ₹750।\nलिंक बायो में 👆",
+          "hashtags": "#PharmEasySale #HealthCommunity #FamilyHealth #PharmEasy #WellnessIndia #MedicineSale #HealthFirst #DealOfTheDay #HealthyLiving #परिवार"
+        },
+        "te": {
+          "caption": "10,000+ కుటుంబాలు ఆరోగ్యంపై ఆదా చేస్తున్నాయి — మీరు? 🏥\n\nPharmEasy 25% OFF సేల్ ఈరోజు అతిపెద్ద హెల్త్ డీల్. ట్రెండింగ్:\n→ నెలవారీ మందులు\n→ విటమిన్లు\n→ థర్మామీటర్\n→ BP మానిటర్\n\nస్మార్ట్ కుటుంబాలు స్మార్ట్‌గా ఆదా చేస్తాయి. PHARM25, మిన్ ₹750.\nబయోలో లింక్ 👆",
+          "hashtags": "#PharmEasySale #HealthCommunity #FamilyHealth #PharmEasy #WellnessIndia #MedicineSale #HealthFirst #DealOfTheDay #HealthyLiving #ఆరోగ్యం"
+        }
+      }
+    }
+  }
+}

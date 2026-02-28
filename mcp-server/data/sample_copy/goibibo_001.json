@@ -1,0 +1,200 @@
+{
+  "merchant_id": "goibibo_001",
+  "merchant_name": "Goibibo",
+  "category": "travel",
+  "generated_at": "2026-02-27T00:00:00Z",
+  "copy": {
+    "email": {
+      "urgency": {
+        "en": {
+          "subject": "Last Few Hours: 25% Off Hotel Bookings on Goibibo",
+          "body": "Your dream getaway is slipping away. Goibibo's 25% off hotel bookings ends in just a few hours. Whether it's a weekend escape to Goa or a hill station retreat, this is the lowest price you'll find this season. Use code GOHOTEL25 on bookings above ₹3,000 and save up to ₹5,000. Don't wake up tomorrow wishing you had booked tonight.",
+          "cta": "Book Before It's Gone"
+        },
+        "hi": {
+          "subject": "आखिरी मौका: Goibibo होटल पर 25% छूट",
+          "body": "छुट्टी का प्लान बना रहे हो? अभी कर लो! Goibibo पर होटल बुकिंग पर 25% छूट बस कुछ ही घंटों में खत्म हो रही है। गोवा हो या शिमला, इस सीज़न इससे सस्ता नहीं मिलेगा। कोड GOHOTEL25 लगाइए, ₹3,000 से ऊपर की बुकिंग पर ₹5,000 तक बचाइए। कल पछताने से अच्छा आज बुक करो।",
+          "cta": "अभी बुक करें"
+        },
+        "te": {
+          "subject": "చివరి గంటలు: Goibibo హోటల్ 25% తగ్గింపు",
+          "body": "ట్రిప్ ప్లాన్ చేస్తున్నారా? ఇప్పుడే చేయండి! Goibibo హోటల్ బుకింగ్‌లపై 25% తగ్గింపు కొన్ని గంటల్లో ముగుస్తుంది. గోవా అయినా ఊటీ అయినా, ఈ సీజన్‌లో ఇంతకంటే తక్కువ ధర ఉండదు. GOHOTEL25 కోడ్ వాడండి, ₹3,000 పైన బుకింగ్‌లపై ₹5,000 వరకు ఆదా. రేపటికి వాయిదా వేయకండి.",
+          "cta": "ఇప్పుడే బుక్ చేయండి"
+        }
+      },
+      "value": {
+        "en": {
+          "subject": "Save Up to ₹5,000 on Hotels — Goibibo 25% Off",
+          "body": "Smart travellers don't pay full price. Get 25% off on hotel bookings across India with Goibibo — from beachfront resorts in Goa to heritage havelis in Rajasthan. A ₹6,000 room? Now just ₹4,500. Apply code GOHOTEL25 on bookings above ₹3,000. Maximum discount ₹5,000. Your next trip just got a whole lot more affordable.",
+          "cta": "Unlock 25% Hotel Savings"
+        },
+        "hi": {
+          "subject": "होटल पर ₹5,000 तक बचाओ — Goibibo 25% छूट",
+          "body": "समझदार यात्री पूरी कीमत नहीं देते। Goibibo पर पूरे भारत के होटल्स पर 25% छूट — गोवा के बीच रिज़ॉर्ट से राजस्थान की हवेली तक। ₹6,000 का कमरा अब सिर्फ ₹4,500 में। कोड GOHOTEL25 लगाइए, ₹3,000+ बुकिंग पर। अधिकतम छूट ₹5,000। अगली ट्रिप अब बजट में।",
+          "cta": "25% बचत पाएं"
+        },
+        "te": {
+          "subject": "హోటల్‌పై ₹5,000 ఆదా — Goibibo 25% ఆఫ్",
+          "body": "తెలివైన యాత్రికులు ఫుల్ ప్రైస్ చెల్లించరు. Goibibo లో భారతదేశం అంతటా హోటల్స్ పై 25% తగ్గింపు — గోవా బీచ్ రిసార్ట్ నుండి రాజస్థాన్ హవేలీ వరకు. ₹6,000 గది ఇప్పుడు ₹4,500. GOHOTEL25 కోడ్, ₹3,000+ బుకింగ్‌లపై. గరిష్టంగా ₹5,000 ఆదా. తదుపరి ట్రిప్ బడ్జెట్‌లో.",
+          "cta": "25% ఆదా పొందండి"
+        }
+      },
+      "social_proof": {
+        "en": {
+          "subject": "8,500+ Travellers Booked Today — Goibibo 25% Off",
+          "body": "Everyone's planning their next trip — are you? Over 8,500 travellers have already grabbed Goibibo's 25% off on hotels today. Top destinations trending right now: Goa, Manali, and Jaipur. Apply code GOHOTEL25 on bookings above ₹3,000 and save up to ₹5,000. The best rooms go first.",
+          "cta": "See Trending Hotels"
+        },
+        "hi": {
+          "subject": "8,500+ लोगों ने आज बुक किया — Goibibo 25% छूट",
+          "body": "सब अपनी अगली ट्रिप प्लान कर रहे हैं — आप? आज 8,500+ यात्रियों ने Goibibo पर 25% छूट से होटल बुक किया। ट्रेंडिंग डेस्टिनेशन: गोवा, मनाली, जयपुर। कोड GOHOTEL25, ₹3,000+ बुकिंग पर ₹5,000 तक बचत। अच्छे कमरे पहले बुक होते हैं।",
+          "cta": "ट्रेंडिंग होटल देखें"
+        },
+        "te": {
+          "subject": "8,500+ మంది ఈరోజు బుక్ చేశారు — Goibibo 25%",
+          "body": "అందరూ తదుపరి ట్రిప్ ప్లాన్ చేస్తున్నారు — మీరు? ఈరోజు 8,500+ యాత్రికులు Goibibo లో 25% తగ్గింపుతో హోటల్ బుక్ చేశారు. ట్రెండింగ్: గోవా, మనాలీ, జైపూర్. GOHOTEL25 కోడ్, ₹3,000+ బుకింగ్‌లపై ₹5,000 వరకు ఆదా. మంచి గదులు ముందే అయిపోతాయి.",
+          "cta": "ట్రెండింగ్ హోటల్స్ చూడండి"
+        }
+      }
+    },
+    "whatsapp": {
+      "urgency": {
+        "en": "⏰ Hurry! Goibibo 25% OFF hotels ends tonight! Code: GOHOTEL25 (min ₹3K). Best rooms vanishing fast — book your trip NOW! 🏨",
+        "hi": "⏰ जल्दी करो! Goibibo होटल 25% OFF आज रात खत्म! कोड: GOHOTEL25 (मिन ₹3K)। अच्छे कमरे भर रहे हैं — अभी बुक करो! 🏨",
+        "te": "⏰ త్వరగా! Goibibo హోటల్ 25% OFF ఈ రాత్రి ముగుస్తుంది! కోడ్: GOHOTEL25 (మిన్ ₹3K). మంచి గదులు నిండిపోతున్నాయి — ఇప్పుడే బుక్ చేయండి! 🏨"
+      },
+      "value": {
+        "en": "💰 Save up to ₹5,000 on hotels! Goibibo 25% OFF — ₹6K room now ₹4.5K. Code: GOHOTEL25, min ₹3K booking. Your trip, your budget 🎯",
+        "hi": "💰 होटल पर ₹5,000 तक बचाओ! Goibibo 25% OFF — ₹6K का कमरा अब ₹4.5K। कोड: GOHOTEL25, मिन ₹3K। बजट में ट्रिप 🎯",
+        "te": "💰 హోటల్‌పై ₹5,000 వరకు ఆదా! Goibibo 25% OFF — ₹6K గది ఇప్పుడు ₹4.5K. కోడ్: GOHOTEL25, మిన్ ₹3K. బడ్జెట్‌లో ట్రిప్ 🎯"
+      },
+      "social_proof": {
+        "en": "🔥 8.5K+ travellers booked Goibibo hotels today at 25% OFF! Goa & Manali trending. Code: GOHOTEL25, min ₹3K. Join the travel wave! ✈️",
+        "hi": "🔥 8.5K+ लोगों ने आज Goibibo होटल 25% OFF पर बुक किया! गोवा-मनाली ट्रेंडिंग। कोड: GOHOTEL25, मिन ₹3K। ट्रिप बनाओ! ✈️",
+        "te": "🔥 8.5K+ మంది Goibibo హోటల్ 25% OFF తో బుక్ చేశారు! గోవా-మనాలీ ట్రెండింగ్. కోడ్: GOHOTEL25, మిన్ ₹3K. ట్రిప్ ప్లాన్ చేయండి! ✈️"
+      }
+    },
+    "push_notification": {
+      "urgency": {
+        "en": {
+          "title": "⏰ Hotel Deal Ending Tonight — 25% Off!",
+          "body": "Goibibo 25% off hotels closing soon. Code GOHOTEL25, min ₹3,000. Best rooms won't last — book now!"
+        },
+        "hi": {
+          "title": "⏰ होटल डील आज रात खत्म — 25% छूट!",
+          "body": "Goibibo होटल 25% छूट जल्द खत्म। कोड GOHOTEL25, मिन ₹3,000। अच्छे कमरे बचे नहीं रहेंगे!"
+        },
+        "te": {
+          "title": "⏰ హోటల్ డీల్ ఈ రాత్రి ముగుస్తుంది — 25% ఆఫ్!",
+          "body": "Goibibo హోటల్ 25% ఆఫ్ త్వరలో ముగుస్తుంది. GOHOTEL25 కోడ్, మిన్ ₹3,000. మంచి గదులు ఉండవు!"
+        }
+      },
+      "value": {
+        "en": {
+          "title": "💰 Save ₹5,000 on Hotels — Goibibo 25% Off",
+          "body": "₹6,000 hotel room now ₹4,500. Code GOHOTEL25, bookings ₹3,000+. Best hotel prices this month."
+        },
+        "hi": {
+          "title": "💰 होटल पर ₹5,000 बचाओ — Goibibo 25% छूट",
+          "body": "₹6,000 का कमरा अब ₹4,500। कोड GOHOTEL25, ₹3,000+ बुकिंग। इस महीने सबसे सस्ता।"
+        },
+        "te": {
+          "title": "💰 హోటల్‌పై ₹5,000 ఆదా — Goibibo 25% ఆఫ్",
+          "body": "₹6,000 గది ఇప్పుడు ₹4,500. GOHOTEL25 కోడ్, ₹3,000+ బుకింగ్. ఈ నెల బెస్ట్ ధరలు."
+        }
+      },
+      "social_proof": {
+        "en": {
+          "title": "🔥 8,500+ Booked Hotels Today on Goibibo!",
+          "body": "Goa, Manali, Jaipur trending. 25% off with GOHOTEL25, min ₹3,000. Don't miss out — book now!"
+        },
+        "hi": {
+          "title": "🔥 8,500+ ने आज Goibibo पर होटल बुक किया!",
+          "body": "गोवा, मनाली, जयपुर ट्रेंडिंग। GOHOTEL25 से 25% छूट, मिन ₹3,000। मौका मत छोड़ो!"
+        },
+        "te": {
+          "title": "🔥 8,500+ మంది Goibibo లో హోటల్ బుక్ చేశారు!",
+          "body": "గోవా, మనాలీ, జైపూర్ ట్రెండింగ్. GOHOTEL25 తో 25% ఆఫ్, మిన్ ₹3,000. మిస్ అవ్వకండి!"
+        }
+      }
+    },
+    "glance_lockscreen": {
+      "urgency": {
+        "en": "Goibibo 25% OFF hotels ends tonight. Code GOHOTEL25 on bookings above Rs.3,000. Save up to Rs.5,000. Best rooms filling up fast.",
+        "hi": "Goibibo होटल 25% OFF आज रात खत्म। कोड GOHOTEL25, Rs.3,000+ बुकिंग पर Rs.5,000 तक बचत। अच्छे कमरे भर रहे हैं।",
+        "te": "Goibibo హోటల్ 25% OFF ఈ రాత్రి ముగుస్తుంది. GOHOTEL25 కోడ్, Rs.3,000+ బుకింగ్‌లపై Rs.5,000 వరకు ఆదా. మంచి గదులు నిండిపోతున్నాయి."
+      },
+      "value": {
+        "en": "Flat 25% OFF hotels on Goibibo. A Rs.6,000 room now costs Rs.4,500. Code GOHOTEL25, min booking Rs.3,000. Max discount Rs.5,000.",
+        "hi": "Goibibo पर होटल पर सीधे 25% छूट। Rs.6,000 का कमरा अब Rs.4,500। कोड GOHOTEL25, मिन Rs.3,000 बुकिंग। अधिकतम छूट Rs.5,000।",
+        "te": "Goibibo లో హోటల్‌పై ఫ్లాట్ 25% OFF. Rs.6,000 గది ఇప్పుడు Rs.4,500. GOHOTEL25 కోడ్, మిన్ Rs.3,000 బుకింగ్. గరిష్ట తగ్గింపు Rs.5,000."
+      },
+      "social_proof": {
+        "en": "8,500 travellers booked Goibibo hotels today at 25% OFF. Goa, Manali, Jaipur trending. Code GOHOTEL25, min Rs.3,000 booking.",
+        "hi": "आज 8,500 यात्रियों ने Goibibo होटल 25% छूट पर बुक किया। गोवा, मनाली, जयपुर ट्रेंडिंग। कोड GOHOTEL25, मिन Rs.3,000।",
+        "te": "ఈరోజు 8,500 మంది Goibibo హోటల్ 25% OFF తో బుక్ చేశారు. గోవా, మనాలీ, జైపూర్ ట్రెండింగ్. GOHOTEL25 కోడ్, మిన్ Rs.3,000."
+      }
+    },
+    "payu_checkout_banner": {
+      "urgency": {
+        "en": "Goibibo 25% OFF — Book Tonight!",
+        "hi": "Goibibo 25% OFF — आज ही बुक करो!",
+        "te": "Goibibo 25% OFF — ఈరోజే బుక్ చేయండి!"
+      },
+      "value": {
+        "en": "Use GOHOTEL25 — Save 25% on Hotels",
+        "hi": "GOHOTEL25 लगाएं — होटल 25% सस्ता",
+        "te": "GOHOTEL25 వాడండి — హోటల్ 25% ఆదా"
+      },
+      "social_proof": {
+        "en": "8.5K+ booked Goibibo hotels today",
+        "hi": "8.5K+ ने आज Goibibo होटल बुक किया",
+        "te": "8.5K+ మంది Goibibo హోటల్ బుక్ చేశారు"
+      }
+    },
+    "instagram": {
+      "urgency": {
+        "en": {
+          "caption": "The clock is ticking on your dream vacation! ⏰\n\nGoibibo just dropped 25% OFF on hotels across India — and it ends TONIGHT. Goa sunsets, Manali snow, Jaipur forts — all at prices you won't see again this season.\n\nSave up to ₹5,000 on your booking.\nCode: GOHOTEL25 | Min booking: ₹3,000\nLink in bio 👆",
+          "hashtags": "#GoibiboOffer #HotelDeal #TravelIndia #LastChance #25PercentOff #Goibibo #TravelDeals #WeekendGetaway #HotelBooking #DealOfTheDay #TravelNow"
+        },
+        "hi": {
+          "caption": "सपनों की छुट्टी का वक्त निकल रहा है! ⏰\n\nGoibibo पर पूरे भारत के होटल्स पर 25% OFF — और आज रात खत्म! गोवा का समुद्र, मनाली की बर्फ, जयपुर के किले — सब इस सीज़न की सबसे कम कीमत पर।\n\n₹5,000 तक बचाइए।\nकोड: GOHOTEL25 | मिन बुकिंग: ₹3,000\nलिंक बायो में 👆",
+          "hashtags": "#GoibiboOffer #HotelDeal #TravelIndia #आखिरीमौका #25PercentOff #Goibibo #TravelDeals #WeekendGetaway #HotelBooking #DealOfTheDay"
+        },
+        "te": {
+          "caption": "మీ కలల ట్రిప్‌కు సమయం అయిపోతోంది! ⏰\n\nGoibibo లో భారతదేశం అంతటా హోటల్స్‌పై 25% OFF — ఈ రాత్రి ముగుస్తుంది! గోవా సూర్యాస్తమయాలు, మనాలీ మంచు, జైపూర్ కోటలు — ఈ సీజన్ అత్యల్ప ధరలో.\n\n₹5,000 వరకు ఆదా.\nకోడ్: GOHOTEL25 | మిన్ బుకింగ్: ₹3,000\nబయోలో లింక్ 👆",
+          "hashtags": "#GoibiboOffer #HotelDeal #TravelIndia #ఆఖరిఅవకాశం #25PercentOff #Goibibo #TravelDeals #WeekendGetaway #HotelBooking #DealOfTheDay"
+        }
+      },
+      "value": {
+        "en": {
+          "caption": "Travel math that makes sense 🧮\n\n₹6,000 Goa resort → ₹4,500 with GOHOTEL25\n₹8,000 Manali hotel → ₹6,000\n₹10,000 Jaipur haveli → ₹7,500\n\n25% OFF all hotel bookings on Goibibo. Save up to ₹5,000.\n\nMin booking ₹3,000 | Code: GOHOTEL25\nLink in bio 👆",
+          "hashtags": "#GoibiboOffer #TravelSavings #HotelDiscount #Goibibo #SmartTravel #BudgetTravel #TravelIndia #HotelBooking #DealAlert #WeekendTrip #TravelSmart"
+        },
+        "hi": {
+          "caption": "ट्रैवल का गणित जो बजट में फिट हो 🧮\n\n₹6,000 गोवा रिज़ॉर्ट → ₹4,500 GOHOTEL25 से\n₹8,000 मनाली होटल → ₹6,000\n₹10,000 जयपुर हवेली → ₹7,500\n\nGoibibo पर होटल बुकिंग पर 25% OFF। ₹5,000 तक बचत।\n\nमिन ₹3,000 | कोड: GOHOTEL25\nलिंक बायो में 👆",
+          "hashtags": "#GoibiboOffer #TravelSavings #HotelDiscount #Goibibo #SmartTravel #BudgetTravel #TravelIndia #HotelBooking #DealAlert #WeekendTrip"
+        },
+        "te": {
+          "caption": "బడ్జెట్‌లో సరిపోయే ట్రావెల్ లెక్క 🧮\n\n₹6,000 గోవా రిసార్ట్ → ₹4,500 GOHOTEL25 తో\n₹8,000 మనాలీ హోటల్ → ₹6,000\n₹10,000 జైపూర్ హవేలీ → ₹7,500\n\nGoibibo లో హోటల్ బుకింగ్‌లపై 25% OFF. ₹5,000 వరకు ఆదా.\n\nమిన్ ₹3,000 | కోడ్: GOHOTEL25\nబయోలో లింక్ 👆",
+          "hashtags": "#GoibiboOffer #TravelSavings #HotelDiscount #Goibibo #SmartTravel #BudgetTravel #TravelIndia #HotelBooking #DealAlert #WeekendTrip"
+        }
+      },
+      "social_proof": {
+        "en": {
+          "caption": "Where is everyone going? 🗺️\n\n8,500+ travellers booked Goibibo at 25% OFF today. Trending:\n→ Goa beach resorts\n→ Manali mountain lodges\n→ Jaipur heritage havelis\n→ Ooty hill stations\n\nCode GOHOTEL25, min ₹3,000. Save up to ₹5,000.\nLink in bio 👆",
+          "hashtags": "#GoibiboOffer #TrendingDestinations #TravelCommunity #Goibibo #TravelIndia #HotelBooking #Wanderlust #TravelDeals #DealOfTheDay #TravelInspo"
+        },
+        "hi": {
+          "caption": "सब कहां जा रहे हैं? 🗺️\n\nआज 8,500+ यात्रियों ने Goibibo पर 25% OFF पर होटल बुक किया। ट्रेंडिंग:\n→ गोवा बीच रिज़ॉर्ट\n→ मनाली माउंटेन लॉज\n→ जयपुर हेरिटेज हवेली\n→ ऊटी हिल स्टेशन\n\nट्रैवल कम्युनिटी ने चुन लिया। कोड GOHOTEL25, मिन ₹3,000। ₹5,000 तक बचत।\nलिंक बायो में 👆",
+          "hashtags": "#GoibiboOffer #TrendingDestinations #TravelCommunity #Goibibo #TravelIndia #HotelBooking #Wanderlust #TravelDeals #DealOfTheDay #ट्रैवल"
+        },
+        "te": {
+          "caption": "అందరూ ఎక్కడికి వెళ్తున్నారు? 🗺️\n\nఈరోజు 8,500+ యాత్రికులు Goibibo లో 25% OFF తో హోటల్ బుక్ చేశారు. ట్రెండింగ్:\n→ గోవా బీచ్ రిసార్ట్లు\n→ మనాలీ మౌంటెన్ లాడ్జ్‌లు\n→ జైపూర్ హెరిటేజ్ హవేలీలు\n→ ఊటీ హిల్ స్టేషన్\n\nట్రావెల్ కమ్యూనిటీ మాట విన్నారు. GOHOTEL25 కోడ్, మిన్ ₹3,000. ₹5,000 వరకు ఆదా.\nబయోలో లింక్ 👆",
+          "hashtags": "#GoibiboOffer #TrendingDestinations #TravelCommunity #Goibibo #TravelIndia #HotelBooking #Wanderlust #TravelDeals #DealOfTheDay #ట్రావెల్"
+        }
+      }
+    }
+  }
+}
